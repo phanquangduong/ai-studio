@@ -1,0 +1,48 @@
+{
+  "name": "remotion",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "remotion studio",
+    "render": "remotion render",
+    "typecheck": "tsc --noEmit",
+    "assets": "tsx scripts/make-assets.ts && tsx scripts/make-sounds.ts",
+    "audio": "tsx scripts/build-audio.ts",
+    "validate": "tsx scripts/validate-project.ts",
+    "movie": "tsx scripts/render-video.ts",
+    "generate": "tsx scripts/generate-video.ts",
+    "schema": "tsx scripts/export-schema.ts",
+    "review": "tsx scripts/review.ts",
+    "approve": "tsx scripts/approve.ts",
+    "variant": "tsx scripts/variant.ts",
+    "design": "tsx scripts/design.ts",
+    "scene": "tsx scripts/scene.ts",
+    "written": "tsx scripts/written.ts",
+    "voices": "tsx scripts/audio.ts",
+    "theme": "tsx scripts/theme.ts",
+    "story": "tsx scripts/story.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "1.21.0",
+    "@fontsource/be-vietnam-pro": "5.3.1",
+    "@fontsource/patrick-hand": "5.3.1",
+    "@remotion/bundler": "4.0.550",
+    "@remotion/captions": "4.0.550",
+    "@remotion/cli": "4.0.550",
+    "@remotion/media": "4.0.550",
+    "@remotion/media-utils": "4.0.550",
+    "@remotion/renderer": "4.0.550",
+    "@remotion/transitions": "4.0.550",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.550",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.3.4",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3"
+  }
+}

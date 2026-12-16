@@ -1,0 +1,35 @@
+[project]
+name = "server"
+version = "0.1.0"
+description = "AI Studio API (FastAPI): text-to-speech (Kokoro, VieNeu), tạo phụ đề (faster-whisper)"
+requires-python = ">=3.10,<3.13"
+dependencies = [
+    # core
+    "fastapi",
+    "uvicorn[standard]",
+    "python-multipart",
+    "python-dotenv",
+    "numpy",
+    "soundfile",
+    # tính năng: tts
+    "kokoro>=0.9.4",
+    "vieneu",
+    # Kokoro cần model spaCy này; khai báo sẵn để không phải tải lúc chạy (uv venv không có pip)
+    "en-core-web-sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl",
+    # tính năng: transcribe
+    "faster-whisper",
+    "av<17",  # faster-whisper 1.2.x chưa tương thích av>=17
+]
+
+[project.scripts]
+dev = "app.main:run"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.metadata]
+allow-direct-references = true
+
+[tool.hatch.build.targets.wheel]
+packages = ["app"]

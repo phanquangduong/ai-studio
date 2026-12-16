@@ -1,0 +1,36 @@
+{
+  "assets": {
+    "hash": "b3cea4405498dc22",
+    "at": "2026-12-16T10:59:43.314Z"
+  },
+  "items": {
+    "assets/character-thay-mot.jpeg": "60de5da914ac0569",
+    "assets/character-thay-hai.jpeg": "e66a3cae312f28d3",
+    "assets/character-thay-ba.jpeg": "74880ba1f37eb40d",
+    "assets/character-be-ti.jpeg": "6bfa843e151e78c9",
+    "assets/environment-paper.jpeg": "62bcf6c957e9ee8f",
+    "assets/environment-village.jpeg": "ffefb0f32b865a70",
+    "assets/prop-tree.jpeg": "3b862851d48577e0",
+    "assets/prop-elephant.jpeg": "15cfedcd2c89cc2e",
+    "assets/prop-basket.jpeg": "dfceeaa81d2d0bf8",
+    "storyboard/bai-hoc-1.jpeg": "cd24c1d5dbb18808",
+    "storyboard/mo-dau-1.jpeg": "627206409a5aa0c2",
+    "storyboard/di-xem-voi-1.jpeg": "fda0d37fe83fe00c",
+    "storyboard/di-xem-voi-2.jpeg": "fda0d37fe83fe00c",
+    "storyboard/so-voi-1.jpeg": "7455cd344bfb149a",
+    "storyboard/so-voi-2.jpeg": "7455cd344bfb149a",
+    "storyboard/so-voi-3.jpeg": "7455cd344bfb149a",
+    "storyboard/so-voi-4.jpeg": "7455cd344bfb149a",
+    "storyboard/so-voi-5.jpeg": "7455cd344bfb149a",
+    "storyboard/ta-voi-1.jpeg": "433aa432798a65b2",
+    "storyboard/ta-voi-2.jpeg": "433aa432798a65b2",
+    "storyboard/ta-voi-3.jpeg": "433aa432798a65b2",
+    "storyboard/cai-nhau-1.jpeg": "019baa8eb29a1aa1",
+    "storyboard/cai-nhau-2.jpeg": "019baa8eb29a1aa1",
+    "storyboard/cai-nhau-3.jpeg": "019baa8eb29a1aa1",
+    "storyboard/cai-nhau-4.jpeg": "019baa8eb29a1aa1",
+    "storyboard/cai-nhau-5.jpeg": "019baa8eb29a1aa1",
+    "storyboard/mot-phan-1.jpeg": "83a6325705fbe581",
+    "storyboard/cai-nhau-6.jpeg": "019baa8eb29a1aa1"
+  }
+}

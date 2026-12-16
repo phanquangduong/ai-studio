@@ -1,0 +1,16 @@
+{
+ "parts": {
+  "handL": [],
+  "handR": [],
+  "glasses": [],
+  "back": []
+ },
+ "sections": {
+  "hat": "Khăn xếp vàng đất (#c9932b), có một đường viền sáng.",
+  "face": "Người lớn, mù (mắt nhắm), da #e9b98a, mặt tròn, má hồng, lông mày bạc trắng (#efe8da).",
+  "beard": "Râu bạc trắng (#efe8da), dáng nhọn, dài vừa.",
+  "outfit": "Áo dài xanh lam (#3f5a73), cổ, nẹp và đai vàng đất (#c9932b); quần nâu sẫm (#3f342c), giày nâu.",
+  "shape": "Dáng người trung bình, chân dài vừa.",
+  "accessory": "không có phụ kiện"
+ }
+}

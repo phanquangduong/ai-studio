@@ -1,20 +1,18 @@
 # Hướng dẫn cho AI agent tạo video
 
 Agent chỉ viết `projects/<id>/project.json`, không viết code React.
-Schema máy đọc được: `docs/project.schema.json` (`npm run schema`). Mẫu đầy đủ: `projects/thay-boi-xem-voi/project.json`.
+Schema máy đọc được: `docs/project.schema.json` (`npm run schema`)..
 
 ## Quy trình
 1. Phân tích truyện, viết kịch bản và storyboard (mỗi cảnh: chuyện gì xảy ra, ai nói, máy quay nhìn đâu).
-2. Chọn asset **trong danh sách dưới**. Nếu thiếu (nhân vật, đạo cụ, môi trường), báo cho người dùng, không thay bằng thứ khác.
+2. Chọn asset **trong danh sách của `npm run assets:list`** (chạy trước khi viết). Nếu thiếu (nhân vật, đạo cụ, môi trường), báo cho người dùng, không thay bằng thứ khác.
 3. Viết `project.json`.
 4. `npm run generate -- <id>` (tạo giọng, kiểm tra, render). Sửa theo thông báo lỗi.
 5. Soát hình: `npm run movie -- <id> --stills=30,200 --scale=0.5`.
 
 ## Asset có sẵn
-- Nhân vật: `thay-mot` (thầy râu trắng), `thay-hai` (nón lá, râu đen), `thay-ba` (khăn xanh, cao), `be-ti` (trẻ em, mắt mở)
-- Môi trường: `village`, `paper` (phông tiêu đề / kết)
-- Đạo cụ: `elephant`, `tree`, `basket`
-- Âm thanh (`assets/audio/`): `music`, `whoosh`, `pop`, `knock`, `chime`, `elephant`, `laugh` (đuôi `.wav`)
+- Nhân vật, môi trường, đạo cụ: chạy `npm run assets:list` để lấy mã, tên và mô tả hiện có (gồm hình có sẵn và hình tạo thêm trong kho chung `public/assets/library.json`). Không đoán mã.
+- Âm thanh (`assets/audio/`): `music`, `whoosh`, `pop`, `chime` (đuôi `.wav`)
 - Giọng: id từ `GET http://localhost:8000/api/voices?engine=vieneu`
 
 ## Preset

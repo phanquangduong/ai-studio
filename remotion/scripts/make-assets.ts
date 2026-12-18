@@ -276,45 +276,6 @@ for (const id of storyCharacters()) {
 
 /* ------------------------------------------------------------------ đạo cụ */
 
-group('prop-elephant', (v) => {
-  const [G, GD] = pick([['#9a8f86', '#80756d'], ['#7f8792', '#676f7a'], ['#a3927f', '#8a7a69']], v, ['#8e8578', '#776e63'])
-  // voi ghép từ: thân, đầu, tai, vòi, ngà (mỗi mảnh một file để cử động riêng)
-  save('props/elephant/body.svg', 760, 560,
-    [[150, 330], [260, 350], [520, 350], [630, 330]].map(([x, y]) =>
-      paper([[x - 52, y], [x + 52, y], [x + 46, 535], [x - 46, 535]], GD) +
-      [-24, 4, 30].map((d) => `<ellipse cx="${x + d}" cy="528" rx="11" ry="8" fill="#e9ddc4"/>`).join('')).join('') +
-    stroke('M690 220 Q752 290 724 390', GD, 16) + paper(oval(724, 400, 16, 30), '#4a3a30') +
-    paper(oval(400, 260, 320, 190, 44), G, { amp: 4 }))
-  save('props/elephant/head.svg', 380, 400,
-    paper(oval(200, 180, 150, 160, 36), G, { amp: 3 }) +
-    `<circle cx="142" cy="138" r="13" fill="#2b1c14"/><circle cx="146" cy="134" r="4" fill="#fff"/>` +
-    stroke('M112 108 Q142 92 172 108', GD, 8))
-  save('props/elephant/ear.svg', 300, 360,
-    paper([[60, 30], [190, 20], [280, 110], [270, 260], [190, 340], [90, 310], [30, 190]], GD, { amp: 5 }) +
-    paper([[90, 70], [180, 62], [240, 130], [232, 240], [176, 296], [108, 272], [66, 180]], '#b98d80', { shadow: false }))
-  save('props/elephant/trunk.svg', 240, 420,
-    paper([[96, 10], [200, 20], [178, 160], [150, 270], [150, 340], [196, 372], [214, 340], [232, 356], [206, 404], [140, 408], [92, 360], [84, 260], [100, 150]], G, { amp: 2 }) +
-    [110, 160, 210, 260, 310].map((y) => stroke(`M${112 - (y - 110) / 14} ${y} Q140 ${y + 14} ${170 - (y - 110) / 6} ${y}`, GD, 5)).join(''))
-  save('props/elephant/tusk.svg', 200, 220,
-    paper([[20, 10], [62, 16], [88, 100], [128, 152], [190, 168], [140, 196], [76, 172], [36, 100]], '#e6d3a0', { amp: 1.5 }))
-})
-
-group('prop-tree', (v) => {
-  const leaves = pick([['#8a6a2f', '#a5813a', '#6f5426', '#b8934a'], ['#2f6b50', '#40805f', '#245540', '#4f9170'], ['#a8552f', '#c06a3a', '#8a4024', '#d08046']], v, ['#4f6138', '#5f7444', '#425232', '#6d8350'])
-  save('props/tree.svg', 420, 620,
-    paper([[180, 260], [240, 260], [262, 610], [160, 610]], '#6b4428') +
-    stroke('M205 340 Q140 280 110 250M220 390 Q290 330 320 280', '#6b4428', 22) +
-    [[210, 140, 170, 130, leaves[0]], [110, 230, 100, 80, leaves[1]], [318, 236, 96, 82, leaves[2]], [230, 100, 110, 80, leaves[3]]]
-      .map(([x, y, rx, ry, c]) => paper(oval(x as number, y as number, rx as number, ry as number), c as string, { amp: 9 })).join(''))
-})
-
-group('prop-basket', (v) => {
-  save('props/basket.svg', 150, 120,
-    stroke('M28 56 Q75 -14 122 56', '#8a6432', 10) +
-    paper([[12, 48], [138, 48], [120, 112], [30, 112]], pick(['#8f6b3a', '#c9a15a', '#a85a3a'], v, '#b98a46')) +
-    stroke('M22 68 H128M27 88 H123M50 52 L58 108M100 52 L92 108', '#7a5528', 4))
-})
-
 /* -------------------------------------------------------------- môi trường */
 
 const hills = (w: number, base: number, amp: number, freq: number, fill: string, h: number) => {
@@ -323,53 +284,6 @@ const hills = (w: number, base: number, amp: number, freq: number, fill: string,
   pts.push([w, h], [0, h])
   return paper(pts, fill, { amp: 4 })
 }
-
-group('environment-village', (v) => {
-  save('env/sky.svg', 2400, 1300,
-    `<rect width="2400" height="1300" fill="#f1dfb8"/>` +
-    [0, 1, 2, 3, 4].map((i) => paper([[-20, i * 130 - 30], [2420, i * 130 - 50], [2420, i * 130 + 110], [-20, i * 130 + 130]],
-      ['#e9cf9d', '#edd6a8', '#f0ddb4', '#f2e2bd', '#f4e7c6'][i], { edge: false, shadow: false, amp: 14 })).join(''))
-  save('env/sun.svg', 260, 260, paper(oval(130, 130, 104, 104), '#d9702f') + paper(oval(130, 130, 74, 74), '#e99a3c', { shadow: false }))
-  save('env/cloud.svg', 420, 170,
-    [[120, 100, 100, 46], [220, 76, 110, 62], [316, 104, 90, 42]].map(([x, y, rx, ry]) => paper(oval(x, y, rx, ry), '#fbf3df', { amp: 4 })).join(''))
-  save('env/mountains.svg', 2600, 620, hills(2600, 250, 150, 0.0062 + v * 0.0009, '#9aa386', 620))
-  save('env/hills.svg', 2600, 520, hills(2600, 190, 90, 0.0048 + v * 0.0011, '#7d8a5c', 520))
-
-  const house = (x: number, y: number, s: number) =>
-    paper([[x, y], [x + 260 * s, y], [x + 260 * s, y + 170 * s], [x, y + 170 * s]], '#e4c48f') +
-    paper([[x - 50 * s, y + 8], [x + 40 * s, y - 100 * s], [x + 220 * s, y - 100 * s], [x + 310 * s, y + 8]], pick(['#55693f', '#8a5a2f', '#3f5a73'], v, '#a8452f')) +
-    paper([[x + 40 * s, y + 70 * s], [x + 100 * s, y + 70 * s], [x + 100 * s, y + 170 * s], [x + 40 * s, y + 170 * s]], '#6b4428') +
-    paper([[x + 150 * s, y + 55 * s], [x + 220 * s, y + 55 * s], [x + 220 * s, y + 110 * s], [x + 150 * s, y + 110 * s]], '#4a3020')
-
-  const bamboo = (x: number) =>
-    Array.from({ length: 4 }, (_, i) => {
-      const bx = x + i * 34 + j(10)
-      const top = 40 + j(40)
-      const lean = j(30)
-      return stroke(`M${bx} 440 Q${bx + lean / 2} 250 ${bx + lean} ${top}`, '#6f7d3f', 13) +
-        Array.from({ length: 5 }, (_, n) => {
-          const ly = top + n * 42
-          const d = n % 2 ? 1 : -1
-          return paper([[bx + lean, ly], [bx + lean + d * 34, ly - 16], [bx + lean + d * 78, ly + 4], [bx + lean + d * 32, ly + 8]], '#5f7444', { edge: false, amp: 1.5 })
-        }).join('')
-    }).join('')
-
-  save('env/village.svg', 2600, 480, bamboo(40) + house(280, 260, 1) + bamboo(690) + house(1780, 290, 0.85) + bamboo(2200))
-  save('env/ground.svg', 2600, 460,
-    paper([[0, 40], [650, 18], [1300, 46], [1950, 16], [2600, 40], [2600, 460], [0, 460]], '#c99a5b', { amp: 5 }) +
-    paper([[260, 210], [1000, 170], [1900, 196], [2320, 260], [1500, 320], [600, 300]], '#d6ab6c', { shadow: false, amp: 8 }) +
-    Array.from({ length: 70 }, () => paper(oval(rnd() * 2600, 90 + rnd() * 350, 5 + rnd() * 10, 3 + rnd() * 5, 8), '#a67a42', { edge: false, shadow: false, amp: 1 })).join(''))
-
-  const tuft = (x: number, s: number) =>
-    Array.from({ length: 9 }, (_, i) => {
-      const a = (i - 4) * 18 * s
-      return paper([[x + i * 12 * s - 40 * s, 260], [x + a * 1.6, 260 - (150 + rnd() * 90) * s], [x + i * 12 * s - 20 * s, 260]],
-        i % 2 ? '#4f6138' : '#3f4f2c', { amp: 2 })
-    }).join('')
-  save('env/foreground-left.svg', 620, 270, tuft(130, 1.05) + tuft(300, 0.7) + tuft(420, 0.45))
-  save('env/foreground-right.svg', 620, 270, tuft(490, 1.05) + tuft(330, 0.7) + tuft(200, 0.45))
-  save('env/leaf.svg', 40, 24, paper([[3, 12], [16, 3], [37, 11], [18, 21]], '#b5662f', { edge: false, amp: 1 }))
-})
 
 group('environment-paper', (v) => {
   const [hill, field] = pick([['#55693f', '#3f5a73'], ['#8a6a2f', '#a8452f'], ['#2f6b63', '#6b3d5a']], v, ['#a8452f', '#55693f'])

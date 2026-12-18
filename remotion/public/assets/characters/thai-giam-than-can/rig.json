@@ -1,0 +1,251 @@
+{
+  "parts": [
+    {
+      "id": "body",
+      "file": "body.svg",
+      "parent": null,
+      "attach": [
+        0,
+        -139
+      ],
+      "pivot": [
+        110,
+        220
+      ],
+      "size": [
+        220,
+        240
+      ],
+      "z": 3
+    },
+    {
+      "id": "legL",
+      "file": "leg.svg",
+      "parent": null,
+      "attach": [
+        -36,
+        -149
+      ],
+      "pivot": [
+        40,
+        14
+      ],
+      "size": [
+        80,
+        163
+      ],
+      "z": 1
+    },
+    {
+      "id": "legR",
+      "file": "leg.svg",
+      "parent": null,
+      "attach": [
+        36,
+        -149
+      ],
+      "pivot": [
+        40,
+        14
+      ],
+      "size": [
+        80,
+        163
+      ],
+      "z": 1
+    },
+    {
+      "id": "armL",
+      "file": "upper-arm.svg",
+      "parent": "body",
+      "attach": [
+        62,
+        42
+      ],
+      "pivot": [
+        40,
+        18
+      ],
+      "size": [
+        80,
+        130
+      ],
+      "z": 4
+    },
+    {
+      "id": "armR",
+      "file": "upper-arm.svg",
+      "parent": "body",
+      "attach": [
+        158,
+        42
+      ],
+      "pivot": [
+        40,
+        18
+      ],
+      "size": [
+        80,
+        130
+      ],
+      "z": 4
+    },
+    {
+      "id": "foreL",
+      "file": "forearm.svg",
+      "parent": "armL",
+      "attach": [
+        40,
+        100
+      ],
+      "pivot": [
+        40,
+        14
+      ],
+      "size": [
+        80,
+        150
+      ],
+      "z": 5
+    },
+    {
+      "id": "foreR",
+      "file": "forearm.svg",
+      "parent": "armR",
+      "attach": [
+        40,
+        100
+      ],
+      "pivot": [
+        40,
+        14
+      ],
+      "size": [
+        80,
+        150
+      ],
+      "z": 5
+    },
+    {
+      "id": "head",
+      "file": "head.svg",
+      "parent": "body",
+      "attach": [
+        110,
+        30
+      ],
+      "pivot": [
+        110,
+        196
+      ],
+      "size": [
+        220,
+        230
+      ],
+      "z": 6
+    },
+    {
+      "id": "eyes",
+      "variants": {
+        "open": "eyes/open.svg",
+        "closed": "eyes/closed.svg",
+        "happy": "eyes/happy.svg",
+        "wide": "eyes/wide.svg"
+      },
+      "parent": "head",
+      "attach": [
+        110,
+        112
+      ],
+      "pivot": [
+        70,
+        25
+      ],
+      "size": [
+        140,
+        50
+      ],
+      "z": 7
+    },
+    {
+      "id": "browL",
+      "file": "brow.svg",
+      "parent": "head",
+      "attach": [
+        75,
+        82
+      ],
+      "pivot": [
+        30,
+        12
+      ],
+      "size": [
+        60,
+        24
+      ],
+      "z": 7
+    },
+    {
+      "id": "browR",
+      "file": "brow.svg",
+      "parent": "head",
+      "attach": [
+        145,
+        82
+      ],
+      "pivot": [
+        30,
+        12
+      ],
+      "size": [
+        60,
+        24
+      ],
+      "z": 7
+    },
+    {
+      "id": "mouth",
+      "variants": {
+        "closed": "mouth/closed.svg",
+        "small": "mouth/small.svg",
+        "open": "mouth/open.svg",
+        "wide": "mouth/wide.svg",
+        "smile": "mouth/smile.svg",
+        "frown": "mouth/frown.svg",
+        "o": "mouth/o.svg"
+      },
+      "parent": "head",
+      "attach": [
+        110,
+        172
+      ],
+      "pivot": [
+        40,
+        25
+      ],
+      "size": [
+        80,
+        50
+      ],
+      "z": 9
+    },
+    {
+      "id": "hat",
+      "file": "hat.svg",
+      "parent": "head",
+      "attach": [
+        110,
+        62
+      ],
+      "pivot": [
+        110,
+        74
+      ],
+      "size": [
+        220,
+        110
+      ],
+      "z": 10
+    }
+  ]
+}

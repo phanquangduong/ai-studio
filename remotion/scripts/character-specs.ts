@@ -14,12 +14,8 @@ export type Look = {
   height?: number // tỉ lệ chân
 }
 
-export const LOOKS: Record<string, Look> = {
-  'thay-mot': { robe: '#7c4a2d', trim: '#c9932b', pants: '#3f342c', skin: '#e9b98a', hair: '#cfc6b8', hat: 'khan', beard: '#efe8da', blind: true },
-  'thay-hai': { robe: '#55693f', trim: '#a8452f', pants: '#4a3b30', skin: '#dca678', hair: '#2e2119', hat: 'non', beard: '#3a2a20', blind: true, height: 0.92 },
-  'thay-ba': { robe: '#a8452f', trim: '#4f6138', pants: '#3b2f45', skin: '#e3ae7e', hair: '#2e2119', hat: 'khan', blind: true, height: 1.06 },
-  'be-ti': { robe: '#d99a26', trim: '#4f6138', pants: '#6b4a32', skin: '#f0c497', hair: '#2e2119', hat: 'tuft', height: 0.55 },
-}
+/** Nhân vật dựng sẵn từ đầu: hiện không có; nhân vật được Claude vẽ theo từng dự án. */
+export const LOOKS: Record<string, Look> = {}
 
 const CHARACTERS = 'public/assets/characters'
 const lookFile = (id: string) => `${CHARACTERS}/${id}/look.json`
@@ -29,7 +25,7 @@ export const lookOf = (id: string): Look | undefined =>
   LOOKS[id] ?? (existsSync(lookFile(id)) ? (JSON.parse(readFileSync(lookFile(id), 'utf8')) as Look) : undefined)
 
 export const storyCharacters = () =>
-  readdirSync(CHARACTERS).filter((id) => !LOOKS[id] && existsSync(lookFile(id)))
+  existsSync(CHARACTERS) ? readdirSync(CHARACTERS).filter((id) => !LOOKS[id] && existsSync(lookFile(id))) : []
 
 export const ROBES = ['#3f5a73', '#6b3d5a', '#2f6b63', '#8a6a2f', '#4b5a2e']
 

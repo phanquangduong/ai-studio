@@ -6,5 +6,5 @@ import { registerRoot, Still } from 'remotion'
 import { Sheet, type SheetProps } from './Sheet'
 
 registerRoot(() => (
-  <Still id="Sheet" component={Sheet} width={1280} height={720} defaultProps={{ kind: 'environment', id: 'village' } as SheetProps} />
+  <Still id="Sheet" component={Sheet} width={1280} height={720} defaultProps={{ kind: 'environment', id: 'paper' } as SheetProps} />
 ))

@@ -32,14 +32,15 @@ export type Review = {
   /** số ảnh cần có */
   total: number
 }
-export type Idea = { idea: string; seconds: number; audience: string }
+export type RefImage = { type: 'image/jpeg'; data: string }
+export type Idea = { idea: string; seconds: number; audience: string; images?: RefImage[] }
 export type Script = {
   title: string
   note: string
   moral: string
   narratorVoice: string
   characters: { key: string; name: string; voice: string; asset: string }[]
-  scenes: { setting: string; summary: string; props: string[]; lines: { speaker: string; text: string }[] }[]
+  scenes: { setting: string; summary: string; label?: string; props: string[]; lines: { speaker: string; text: string }[] }[]
 }
 export type AssetType = 'character' | 'environment' | 'prop'
 /** Một thứ truyện cần: nhân vật, bối cảnh hoặc đạo cụ. */
@@ -67,7 +68,7 @@ export type BoardScene = {
 export type Story = {
   exists: true
   input: Idea
-  voices: { id: string; label: string }[]
+  voices: { id: string; label: string; group?: string }[]
   plan: { note: string; elements: PlanElement[] }
   library: LibraryItem[]
   /** tên hiển thị của bối cảnh và đạo cụ */

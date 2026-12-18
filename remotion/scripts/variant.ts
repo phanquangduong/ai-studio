@@ -1,4 +1,4 @@
-/** npm run variant -- <dự án> --item=character-thay-mot.jpeg [--reset]  → đổi mẫu hình rồi chụp lại */
+/** npm run variant -- <dự án> --item=character-<mã>.jpeg [--reset]  → đổi mẫu hình rồi chụp lại */
 import { execFileSync } from 'node:child_process'
 import { existsSync, writeFileSync } from 'node:fs'
 import { backupDesign } from './design-spec'

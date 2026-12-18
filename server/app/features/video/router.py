@@ -41,10 +41,18 @@ def status(project_id: ProjectId):
     return service.run_script("status", project_id)
 
 
+class RefImage(BaseModel):
+    """Ảnh minh họa đính kèm ý tưởng (base64, không có tiền tố data:)."""
+
+    type: Literal["image/jpeg", "image/png", "image/webp"]
+    data: str = Field(min_length=1, max_length=4_000_000, pattern=r"^[A-Za-z0-9+/=]+$")
+
+
 class IdeaRequest(BaseModel):
     idea: str = Field(min_length=5)
-    seconds: int = Field(ge=20, le=180)
+    seconds: int = Field(ge=20, le=1800)
     audience: str = Field(default="", max_length=100)
+    images: list[RefImage] = Field(default_factory=list, max_length=4)
 
 
 class ScriptRequest(BaseModel):

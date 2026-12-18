@@ -1,5 +1,267 @@
 {
-  "characters": {},
-  "environments": {},
-  "props": {}
+  "characters": {
+    "hoang-de": {
+      "name": "Hoàng đế",
+      "kind": "human",
+      "description": "Nam, khoảng 40-50 tuổi, dáng đầy đặn, uy nghiêm, mặt nghiêm nghị, ria mép. Đội mũ triều đình màu đỏ có ngọc trang trí ở giữa, đuôi tóc bím rủ hai bên vai. Mặc long bào vàng thêu rồng xanh và mây, cổ và cổ tay áo xanh lam, thắt đai da có khóa tròn. Ngồi trên ngai vàng."
+    },
+    "thai-giam-than-can": {
+      "name": "Thái giám thân cận",
+      "kind": "human",
+      "description": "Nam trung niên, mặt nhẵn không râu, dáng khom nhẹ, cung kính. Đội mũ tròn đen có nút nhỏ trên đỉnh. Mặc áo dài màu cam gạch, cổ áo đen, thắt đai đen. Dùng cho thái giám đứng cạnh hoàng đế, trình tấu chương, truyền đạt thông tin và đứng sau rèm."
+    },
+    "thai-giam-phuc-vu": {
+      "name": "Thái giám phục vụ",
+      "kind": "human",
+      "description": "Nam, trẻ hơn hoặc trung niên, mặt nhẵn không râu. Đội mũ cánh cao màu nâu xám, mặc áo dài cam vàng, tạp dề xanh ngọc thắt ngang eo, tay khoanh trước ngực. Làm việc thường ngày: bưng thức ăn, đưa thư, canh giữ cung điện. Khác thái giám thân cận ở mũ cao và tạp dề xanh."
+    },
+    "quan-dai-than": {
+      "name": "Quan đại thần",
+      "kind": "human",
+      "description": "Nam, 45-60 tuổi, vẻ nghiêm nghị, có người để râu dê. Đội mũ tròn đen. Mặc áo dài xám xanh hoặc nâu đỏ, cổ áo đen, đeo chuỗi hạt dài trên ngực. Đứng chờ được triệu kiến. Khác thái giám ở chuỗi hạt, râu và màu áo trầm."
+    },
+    "chim-hac": {
+      "name": "Chim hạc",
+      "kind": "creature",
+      "description": "Hạc trắng cổ dài, chân cao, lông đuôi và cánh đen xám, đứng yên hoặc bước chậm trong sân cung. Chỉ là chi tiết trang trí không khí."
+    }
+  },
+  "environments": {
+    "san-cung-dien-hoang-thanh": {
+      "name": "Sân cung điện hoàng thành",
+      "description": "Sân lát gạch rộng ngoài trời trong hoàng cung Trung Hoa, ánh hoàng hôn vàng cam, sương mỏng. Cột đỏ khắc rồng vàng, mái ngói vàng cong, lan can đá trắng, đèn lồng treo. Có chim hạc đứng ở sân.",
+      "layers": [
+        {
+          "asset": "assets/env/san-cung-dien-hoang-thanh/sky.svg",
+          "x": -340,
+          "y": -110,
+          "width": 2600,
+          "height": 1300,
+          "depth": 0.05
+        },
+        {
+          "asset": "assets/env/san-cung-dien-hoang-thanh/far.svg",
+          "x": -340,
+          "y": -110,
+          "width": 2600,
+          "height": 1300,
+          "depth": 0.25
+        },
+        {
+          "asset": "assets/env/san-cung-dien-hoang-thanh/near.svg",
+          "x": -340,
+          "y": -110,
+          "width": 2600,
+          "height": 1300,
+          "depth": 0.55
+        },
+        {
+          "asset": "assets/env/san-cung-dien-hoang-thanh/ground.svg",
+          "x": -340,
+          "y": -110,
+          "width": 2600,
+          "height": 1300,
+          "depth": 1
+        },
+        {
+          "asset": "assets/env/san-cung-dien-hoang-thanh/front.svg",
+          "x": -340,
+          "y": -110,
+          "width": 2600,
+          "height": 1300,
+          "depth": 1.35
+        }
+      ]
+    },
+    "dien-thiet-trieu": {
+      "name": "Điện thiết triều",
+      "description": "Nội điện cung đình nền vàng ấm, có ngai vàng chạm khắc ở giữa. Hai bên là cột, bình sứ và bàn gỗ đen. Có tấm rèm để thái giám đứng phía sau. Dùng cho cảnh hoàng đế tiếp quan và cảnh ngai vàng trống.",
+      "layers": [
+        {
+          "asset": "assets/env/dien-thiet-trieu/sky.svg",
+          "x": -340,
+          "y": -110,
+          "width": 2600,
+          "height": 1300,
+          "depth": 0.05
+        },
+        {
+          "asset": "assets/env/dien-thiet-trieu/far.svg",
+          "x": -340,
+          "y": -110,
+          "width": 2600,
+          "height": 1300,
+          "depth": 0.25
+        },
+        {
+          "asset": "assets/env/dien-thiet-trieu/near.svg",
+          "x": -340,
+          "y": -110,
+          "width": 2600,
+          "height": 1300,
+          "depth": 0.55
+        },
+        {
+          "asset": "assets/env/dien-thiet-trieu/ground.svg",
+          "x": -340,
+          "y": -110,
+          "width": 2600,
+          "height": 1300,
+          "depth": 1
+        },
+        {
+          "asset": "assets/env/dien-thiet-trieu/front.svg",
+          "x": -340,
+          "y": -110,
+          "width": 2600,
+          "height": 1300,
+          "depth": 1.35
+        }
+      ]
+    },
+    "hem-cung-giua-hai-buc-tuong-do": {
+      "name": "Hẻm cung giữa hai bức tường đỏ",
+      "description": "Con đường lát xám hẹp giữa hai bức tường cung đỏ cam cao. Phía xa thấy mái ngói cung điện, cành cây khô, trời xanh ngọc có chim trắng bay. Dùng cho cảnh sinh hoạt hằng ngày của thái giám.",
+      "layers": [
+        {
+          "asset": "assets/env/hem-cung-giua-hai-buc-tuong-do/sky.svg",
+          "x": -340,
+          "y": -110,
+          "width": 2600,
+          "height": 1300,
+          "depth": 0.05
+        },
+        {
+          "asset": "assets/env/hem-cung-giua-hai-buc-tuong-do/far.svg",
+          "x": -340,
+          "y": -110,
+          "width": 2600,
+          "height": 1300,
+          "depth": 0.25
+        },
+        {
+          "asset": "assets/env/hem-cung-giua-hai-buc-tuong-do/near.svg",
+          "x": -340,
+          "y": -110,
+          "width": 2600,
+          "height": 1300,
+          "depth": 0.55
+        },
+        {
+          "asset": "assets/env/hem-cung-giua-hai-buc-tuong-do/ground.svg",
+          "x": -340,
+          "y": -110,
+          "width": 2600,
+          "height": 1300,
+          "depth": 1
+        },
+        {
+          "asset": "assets/env/hem-cung-giua-hai-buc-tuong-do/front.svg",
+          "x": -340,
+          "y": -110,
+          "width": 2600,
+          "height": 1300,
+          "depth": 1.35
+        }
+      ]
+    },
+    "sanh-trong-co-cua-so-cham-hoa-va": {
+      "name": "Sảnh trong có cửa sổ chạm hoa văn",
+      "description": "Sảnh cung điện tối ấm, nền đá phiến, cửa chính ở giữa sáng rực. Hai bên là cửa sổ gỗ chạm hoa văn. Đèn lồng treo trần. Dùng cho cảnh trầm lắng khi mất tín nhiệm.",
+      "layers": [
+        {
+          "asset": "assets/env/sanh-trong-co-cua-so-cham-hoa-va/sky.svg",
+          "x": -340,
+          "y": -110,
+          "width": 2600,
+          "height": 1300,
+          "depth": 0.05
+        },
+        {
+          "asset": "assets/env/sanh-trong-co-cua-so-cham-hoa-va/far.svg",
+          "x": -340,
+          "y": -110,
+          "width": 2600,
+          "height": 1300,
+          "depth": 0.25
+        },
+        {
+          "asset": "assets/env/sanh-trong-co-cua-so-cham-hoa-va/near.svg",
+          "x": -340,
+          "y": -110,
+          "width": 2600,
+          "height": 1300,
+          "depth": 0.55
+        },
+        {
+          "asset": "assets/env/sanh-trong-co-cua-so-cham-hoa-va/ground.svg",
+          "x": -340,
+          "y": -110,
+          "width": 2600,
+          "height": 1300,
+          "depth": 1
+        },
+        {
+          "asset": "assets/env/sanh-trong-co-cua-so-cham-hoa-va/front.svg",
+          "x": -340,
+          "y": -110,
+          "width": 2600,
+          "height": 1300,
+          "depth": 1.35
+        }
+      ]
+    }
+  },
+  "props": {
+    "tau-chuong": {
+      "name": "Tấu chương",
+      "description": "Cuộn giấy trắng ngà viết chữ Hán, cuốn một đầu. Thái giám cầm để truyền đạt giữa quan và hoàng đế.",
+      "file": "assets/props/tau-chuong/prop.svg",
+      "x": -230,
+      "y": -102,
+      "width": 462,
+      "height": 126,
+      "sway": false
+    },
+    "quat-long-lon": {
+      "name": "Quạt lông lớn",
+      "description": "Quạt hình lá lớn màu nâu vàng, cán gỗ dài. Là đồ nghi trượng đứng cạnh hoàng đế.",
+      "file": "assets/props/quat-long-lon/prop.svg",
+      "x": -128,
+      "y": -540,
+      "width": 258,
+      "height": 556,
+      "sway": false
+    },
+    "ngai-vang": {
+      "name": "Ngai vàng",
+      "description": "Ghế rồng chạm khắc cầu kỳ, màu vàng đồng, tay vịn cong. Có cảnh ngai để trống.",
+      "file": "assets/props/ngai-vang/prop.svg",
+      "x": -312,
+      "y": -552,
+      "width": 626,
+      "height": 568,
+      "sway": false
+    },
+    "tam-rem-cung": {
+      "name": "Tấm rèm cung",
+      "description": "Rèm vải lụa dày màu đỏ sẫm hoặc vàng, viền thêu, rủ từ trần xuống. Che chỗ thái giám đứng phía sau.",
+      "file": "assets/props/tam-rem-cung/prop.svg",
+      "x": -418,
+      "y": -552,
+      "width": 838,
+      "height": 574,
+      "sway": true
+    },
+    "binh-su-xanh-trang": {
+      "name": "Bình sứ xanh trắng",
+      "description": "Bình sứ cổ cao hoa văn xanh lam trên nền trắng, đặt trên bàn gỗ đen.",
+      "file": "assets/props/binh-su-xanh-trang/prop.svg",
+      "x": -200,
+      "y": -442,
+      "width": 402,
+      "height": 458,
+      "sway": false
+    }
+  }
 }

@@ -1,0 +1,1623 @@
+{
+  "version": 1,
+  "project": {
+    "id": "truyen-261217-212554",
+    "title": "Thái giám Trung Hoa – Những người đứng sau bức rèm quyền lực",
+    "width": 1280,
+    "height": 720,
+    "fps": 30,
+    "subtitles": true
+  },
+  "cast": {
+    "ke": {
+      "name": "Người kể",
+      "voice": "Thiện Minh",
+      "color": "#e9cf9d"
+    },
+    "hoang-de": {
+      "character": "hoang-de",
+      "name": "Hoàng đế",
+      "voice": "Đức Trí",
+      "color": "#e0a458"
+    },
+    "thai-giam-chinh": {
+      "character": "thai-giam-than-can",
+      "name": "Thái giám thân cận",
+      "voice": "Xuân Vĩnh",
+      "color": "#a3bd7b"
+    },
+    "thai-giam-phuc-vu": {
+      "character": "thai-giam-phuc-vu",
+      "name": "Thái giám phục vụ",
+      "voice": "Hải Đăng",
+      "color": "#e58a70"
+    },
+    "quan-dai-than": {
+      "character": "quan-dai-than",
+      "name": "Quan đại thần",
+      "voice": "Quang Sơn",
+      "color": "#f2c14e"
+    },
+    "chim-hac": {
+      "character": "chim-hac",
+      "name": "Chim hạc",
+      "voice": "Phạm Tuyên",
+      "color": "#8fb8d8"
+    }
+  },
+  "music": {
+    "file": "assets/audio/music.wav",
+    "volume": 0.35
+  },
+  "scenes": [
+    {
+      "id": "canh-1",
+      "environment": "paper",
+      "duration": 4,
+      "transition": {
+        "type": "none",
+        "duration": 0.8
+      },
+      "leadIn": 1,
+      "tail": 1,
+      "characters": [],
+      "props": [],
+      "shots": [
+        {
+          "preset": "parallax",
+          "at": 0,
+          "intensity": 0.5
+        },
+        {
+          "preset": "dollyIn",
+          "at": {
+            "line": 2,
+            "edge": "start",
+            "offset": 0
+          },
+          "intensity": 0.5
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "ke",
+          "text": "Có một nhóm người không bao giờ ngồi lên ngai vàng. Họ không mang họ vua, cũng chẳng phải con cháu hoàng tộc.",
+          "emphasis": [],
+          "pause": 0.35
+        },
+        {
+          "speaker": "ke",
+          "text": "Vậy mà có lúc, họ khiến cả triều đình phải dè chừng. Họ là thái giám.",
+          "emphasis": [],
+          "pause": 0.35
+        },
+        {
+          "speaker": "ke",
+          "text": "Làm sao những người phục vụ trong cung lại có thể bước vào trung tâm quyền lực? Câu chuyện bắt đầu từ phía sau một tấm rèm.",
+          "emphasis": [],
+          "pause": 0.35
+        }
+      ],
+      "sfx": [],
+      "titles": [
+        {
+          "kind": "chapter",
+          "text": "Thái giám Trung Hoa – Những người đứng sau bức rèm quyền lực",
+          "at": 0.6,
+          "duration": 3
+        }
+      ]
+    },
+    {
+      "id": "canh-2",
+      "environment": "dien-thiet-trieu",
+      "duration": 4,
+      "transition": {
+        "type": "paperWipe",
+        "duration": 0.9
+      },
+      "leadIn": 1,
+      "tail": 1,
+      "characters": [
+        {
+          "id": "thai-giam-chinh",
+          "position": {
+            "x": 560,
+            "y": 960
+          },
+          "scale": 1,
+          "facing": "right",
+          "mood": "neutral",
+          "moveAt": 0,
+          "moveDuration": 2,
+          "actions": [
+            {
+              "preset": "idle",
+              "at": {
+                "line": 1,
+                "edge": "start",
+                "offset": 0
+              },
+              "duration": 2,
+              "intensity": 1,
+              "delay": 0,
+              "easing": "easeInOut",
+              "loop": false
+            }
+          ]
+        },
+        {
+          "id": "hoang-de",
+          "position": {
+            "x": 960,
+            "y": 960
+          },
+          "scale": 1,
+          "facing": "left",
+          "mood": "neutral",
+          "moveAt": 0,
+          "moveDuration": 2,
+          "actions": [
+            {
+              "preset": "raiseHand",
+              "at": {
+                "line": 0,
+                "edge": "start",
+                "offset": 0
+              },
+              "duration": 2,
+              "intensity": 1,
+              "delay": 0,
+              "easing": "easeInOut",
+              "loop": false
+            }
+          ]
+        },
+        {
+          "id": "thai-giam-phuc-vu",
+          "position": {
+            "x": 1360,
+            "y": 960
+          },
+          "scale": 1,
+          "facing": "left",
+          "mood": "neutral",
+          "moveAt": 0,
+          "moveDuration": 2,
+          "actions": []
+        },
+        {
+          "id": "chim-hac",
+          "position": {
+            "x": 1700,
+            "y": 890
+          },
+          "scale": 1,
+          "facing": "left",
+          "mood": "neutral",
+          "moveAt": 0,
+          "moveDuration": 2,
+          "actions": [
+            {
+              "preset": "nod",
+              "at": {
+                "line": 1,
+                "edge": "start",
+                "offset": 0
+              },
+              "duration": 1.5,
+              "intensity": 1,
+              "delay": 0,
+              "easing": "easeInOut",
+              "loop": false
+            }
+          ]
+        }
+      ],
+      "props": [
+        {
+          "id": "ngai-vang",
+          "asset": "ngai-vang",
+          "position": {
+            "x": 960,
+            "y": 930
+          },
+          "scale": 1,
+          "depth": 1,
+          "order": "behind"
+        },
+        {
+          "id": "tam-rem-cung",
+          "asset": "tam-rem-cung",
+          "position": {
+            "x": 960,
+            "y": 930
+          },
+          "scale": 1,
+          "depth": 1,
+          "order": "behind"
+        },
+        {
+          "id": "quat-long-lon",
+          "asset": "quat-long-lon",
+          "position": {
+            "x": 1500,
+            "y": 930
+          },
+          "scale": 1,
+          "depth": 1,
+          "order": "behind"
+        }
+      ],
+      "shots": [
+        {
+          "preset": "staticWide",
+          "at": 0,
+          "intensity": 0.5
+        },
+        {
+          "preset": "medium",
+          "at": {
+            "line": 1,
+            "edge": "start",
+            "offset": 0
+          },
+          "intensity": 0.5,
+          "target": "thai-giam-chinh"
+        },
+        {
+          "preset": "closeUp",
+          "at": {
+            "line": 2,
+            "edge": "start",
+            "offset": 0
+          },
+          "intensity": 0.5,
+          "target": "hoang-de"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "ke",
+          "text": "Hãy tưởng tượng một buổi chầu trong hoàng cung. Hoàng đế ngồi trên ngai vàng, uy nghiêm, bách quan cúi đầu.",
+          "emphasis": [],
+          "pause": 0.35
+        },
+        {
+          "speaker": "ke",
+          "text": "Nhưng nhìn kỹ hơn, hai bên ngai luôn có những bóng áo lặng lẽ đứng chờ, phía sau tấm rèm cung.",
+          "emphasis": [],
+          "pause": 0.35
+        },
+        {
+          "speaker": "ke",
+          "text": "Họ không có ngai vàng. Nhưng họ lại đứng gần người nắm quyền tối cao hơn bất kỳ vị quan nào.",
+          "emphasis": [],
+          "pause": 0.35
+        }
+      ],
+      "sfx": [],
+      "titles": [
+        {
+          "kind": "chapter",
+          "text": "HOÀNG CUNG TRUNG HOA",
+          "at": 0.4,
+          "duration": 3
+        }
+      ]
+    },
+    {
+      "id": "canh-3",
+      "environment": "san-cung-dien-hoang-thanh",
+      "duration": 4,
+      "transition": {
+        "type": "slide",
+        "duration": 0.9
+      },
+      "leadIn": 1,
+      "tail": 1,
+      "characters": [
+        {
+          "id": "thai-giam-phuc-vu",
+          "position": {
+            "x": 700,
+            "y": 960
+          },
+          "scale": 1,
+          "facing": "right",
+          "mood": "sad",
+          "from": {
+            "x": -300,
+            "y": 960
+          },
+          "moveAt": 0,
+          "moveDuration": 3,
+          "actions": [
+            {
+              "preset": "sad",
+              "at": {
+                "line": 2,
+                "edge": "start",
+                "offset": 0
+              },
+              "duration": 2.5,
+              "intensity": 1,
+              "delay": 0,
+              "easing": "easeInOut",
+              "loop": false
+            }
+          ]
+        },
+        {
+          "id": "thai-giam-chinh",
+          "position": {
+            "x": 1200,
+            "y": 960
+          },
+          "scale": 1,
+          "facing": "left",
+          "mood": "neutral",
+          "moveAt": 0,
+          "moveDuration": 2,
+          "actions": [
+            {
+              "preset": "point",
+              "at": {
+                "line": 0,
+                "edge": "start",
+                "offset": 0
+              },
+              "duration": 2,
+              "intensity": 1,
+              "delay": 0,
+              "easing": "easeInOut",
+              "loop": false
+            }
+          ]
+        },
+        {
+          "id": "chim-hac",
+          "position": {
+            "x": 1600,
+            "y": 890
+          },
+          "scale": 1,
+          "facing": "left",
+          "mood": "neutral",
+          "moveAt": 0,
+          "moveDuration": 2,
+          "actions": [
+            {
+              "preset": "sad",
+              "at": {
+                "line": 3,
+                "edge": "start",
+                "offset": 0
+              },
+              "duration": 2,
+              "intensity": 1,
+              "delay": 0,
+              "easing": "easeInOut",
+              "loop": false
+            }
+          ]
+        }
+      ],
+      "props": [],
+      "shots": [
+        {
+          "preset": "staticWide",
+          "at": 0,
+          "intensity": 0.5
+        },
+        {
+          "preset": "medium",
+          "at": {
+            "line": 2,
+            "edge": "start",
+            "offset": 0
+          },
+          "intensity": 0.5,
+          "target": "thai-giam-phuc-vu"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "ke",
+          "text": "Thái giám, hay hoạn quan, là những nam nhân sống và làm việc trong hoàng cung, phục vụ nhà vua và hậu cung.",
+          "emphasis": [],
+          "pause": 0.35
+        },
+        {
+          "speaker": "ke",
+          "text": "Nhiều người vào cung từ khi còn trẻ, vì gia cảnh nghèo khó, hoặc vì bị đưa đi sau những cuộc chiến.",
+          "emphasis": [],
+          "pause": 0.35
+        },
+        {
+          "speaker": "ke",
+          "text": "Họ phải chịu một thủ tục đau đớn, và từ đó gần như không còn đường quay về cuộc sống bên ngoài.",
+          "emphasis": [],
+          "pause": 0.35
+        },
+        {
+          "speaker": "ke",
+          "text": "Cánh cổng cung điện đóng lại sau lưng họ. Cả cuộc đời giờ đây gắn liền với những bức tường đỏ.",
+          "emphasis": [],
+          "pause": 0.35
+        }
+      ],
+      "sfx": [],
+      "titles": [
+        {
+          "kind": "chapter",
+          "text": "THÁI GIÁM LÀ AI?",
+          "at": 0.4,
+          "duration": 3
+        }
+      ]
+    },
+    {
+      "id": "canh-4",
+      "environment": "hem-cung-giua-hai-buc-tuong-do",
+      "duration": 4,
+      "transition": {
+        "type": "paperFold",
+        "duration": 0.9
+      },
+      "leadIn": 1,
+      "tail": 1,
+      "characters": [
+        {
+          "id": "thai-giam-phuc-vu",
+          "position": {
+            "x": 600,
+            "y": 960
+          },
+          "scale": 1,
+          "facing": "right",
+          "mood": "neutral",
+          "from": {
+            "x": -300,
+            "y": 960
+          },
+          "moveAt": 0,
+          "moveDuration": 3,
+          "actions": [
+            {
+              "preset": "nod",
+              "at": {
+                "line": 1,
+                "edge": "start",
+                "offset": 0
+              },
+              "duration": 1.5,
+              "intensity": 1,
+              "delay": 0,
+              "easing": "easeInOut",
+              "loop": false
+            }
+          ]
+        },
+        {
+          "id": "hoang-de",
+          "position": {
+            "x": 1300,
+            "y": 960
+          },
+          "scale": 1,
+          "facing": "left",
+          "mood": "neutral",
+          "moveAt": 0,
+          "moveDuration": 2,
+          "actions": [
+            {
+              "preset": "idle",
+              "at": {
+                "line": 2,
+                "edge": "start",
+                "offset": 0
+              },
+              "duration": 2,
+              "intensity": 1,
+              "delay": 0,
+              "easing": "easeInOut",
+              "loop": false
+            }
+          ]
+        }
+      ],
+      "props": [
+        {
+          "id": "binh-su-xanh-trang",
+          "asset": "binh-su-xanh-trang",
+          "position": {
+            "x": 1750,
+            "y": 930
+          },
+          "scale": 1,
+          "depth": 1,
+          "order": "behind"
+        }
+      ],
+      "shots": [
+        {
+          "preset": "parallax",
+          "at": 0,
+          "intensity": 0.5
+        },
+        {
+          "preset": "medium",
+          "at": {
+            "line": 1,
+            "edge": "start",
+            "offset": 0
+          },
+          "intensity": 0.5,
+          "target": "thai-giam-phuc-vu"
+        },
+        {
+          "preset": "medium",
+          "at": {
+            "line": 2,
+            "edge": "start",
+            "offset": 0
+          },
+          "intensity": 0.5,
+          "target": "hoang-de"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "ke",
+          "text": "Ngày của họ bắt đầu khi trời còn chưa sáng. Người bưng thức ăn, người đưa thư, người canh giữ cung điện.",
+          "emphasis": [],
+          "pause": 0.35
+        },
+        {
+          "speaker": "thai-giam-phuc-vu",
+          "text": "Thưa, bữa sáng đã chuẩn bị xong. Xin để nô tài mang vào cho bệ hạ.",
+          "emphasis": [],
+          "pause": 0.35
+        },
+        {
+          "speaker": "ke",
+          "text": "Họ bước đi nhẹ nhàng, nói năng khẽ khàng, và học cách không bao giờ làm phiền chủ nhân.",
+          "emphasis": [],
+          "pause": 0.35
+        },
+        {
+          "speaker": "ke",
+          "text": "Phần lớn thái giám cả đời chỉ làm những việc nhỏ ấy. Nhưng chính những việc nhỏ lại đặt họ rất gần hoàng đế.",
+          "emphasis": [],
+          "pause": 0.35
+        }
+      ],
+      "sfx": [],
+      "titles": [
+        {
+          "kind": "chapter",
+          "text": "MỘT NGÀY TRONG CUNG",
+          "at": 0.4,
+          "duration": 3
+        }
+      ]
+    },
+    {
+      "id": "canh-5",
+      "environment": "sanh-trong-co-cua-so-cham-hoa-va",
+      "duration": 4,
+      "transition": {
+        "type": "maskReveal",
+        "duration": 0.9
+      },
+      "leadIn": 1,
+      "tail": 1,
+      "characters": [
+        {
+          "id": "thai-giam-chinh",
+          "position": {
+            "x": 700,
+            "y": 960
+          },
+          "scale": 1,
+          "facing": "right",
+          "mood": "neutral",
+          "moveAt": 0,
+          "moveDuration": 2,
+          "actions": [
+            {
+              "preset": "nod",
+              "at": {
+                "line": 2,
+                "edge": "start",
+                "offset": 0
+              },
+              "duration": 1.5,
+              "intensity": 1,
+              "delay": 0,
+              "easing": "easeInOut",
+              "loop": false
+            }
+          ]
+        },
+        {
+          "id": "hoang-de",
+          "position": {
+            "x": 1200,
+            "y": 960
+          },
+          "scale": 1,
+          "facing": "left",
+          "mood": "neutral",
+          "moveAt": 0,
+          "moveDuration": 2,
+          "actions": [
+            {
+              "preset": "talk",
+              "at": {
+                "line": 5,
+                "edge": "start",
+                "offset": 0
+              },
+              "duration": 3,
+              "intensity": 1,
+              "delay": 0,
+              "easing": "easeInOut",
+              "loop": false
+            },
+            {
+              "preset": "raiseHand",
+              "at": {
+                "line": 5,
+                "edge": "start",
+                "offset": 0
+              },
+              "duration": 2,
+              "intensity": 1,
+              "delay": 0,
+              "easing": "easeInOut",
+              "loop": false
+            }
+          ]
+        }
+      ],
+      "props": [
+        {
+          "id": "tam-rem-cung",
+          "asset": "tam-rem-cung",
+          "position": {
+            "x": 960,
+            "y": 930
+          },
+          "scale": 1,
+          "depth": 1,
+          "order": "behind"
+        }
+      ],
+      "shots": [
+        {
+          "preset": "staticWide",
+          "at": 0,
+          "intensity": 0.5
+        },
+        {
+          "preset": "medium",
+          "at": {
+            "line": 5,
+            "edge": "start",
+            "offset": 0
+          },
+          "intensity": 0.5,
+          "target": "hoang-de"
+        },
+        {
+          "preset": "closeUp",
+          "at": {
+            "line": 6,
+            "edge": "start",
+            "offset": 0
+          },
+          "intensity": 0.5,
+          "target": "thai-giam-chinh"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "ke",
+          "text": "Hoàng đế sống sau nhiều lớp tường cung. Quan ngoài triều muốn gặp vua phải theo nghi lễ chặt chẽ.",
+          "emphasis": [],
+          "pause": 0.35
+        },
+        {
+          "speaker": "ke",
+          "text": "Còn thái giám thì khác. Họ có mặt khi vua thức dậy, khi dùng bữa, khi đọc sách, cả khi vua mệt mỏi.",
+          "emphasis": [],
+          "pause": 0.35
+        },
+        {
+          "speaker": "ke",
+          "text": "Lâu ngày, sự quen thuộc sinh ra tín nhiệm. Có khi vua nói chuyện với họ nhiều hơn với bất kỳ vị quan nào.",
+          "emphasis": [],
+          "pause": 0.35
+        },
+        {
+          "speaker": "ke",
+          "text": "Hơn nữa, quan ngoại triều có gia tộc, có bè phái. Nhà vua luôn phải đề phòng họ.",
+          "emphasis": [],
+          "pause": 0.35
+        },
+        {
+          "speaker": "ke",
+          "text": "Thái giám thì không con cháu nối dõi, không dòng họ phía sau. Vua dễ nghĩ rằng họ chỉ biết trông cậy vào mình.",
+          "emphasis": [],
+          "pause": 0.35
+        },
+        {
+          "speaker": "hoang-de",
+          "text": "Triều thần ai cũng có phe cánh riêng. Còn những người này, trẫm là chỗ dựa duy nhất của họ.",
+          "emphasis": [],
+          "pause": 0.35
+        },
+        {
+          "speaker": "ke",
+          "text": "Niềm tin ấy, dù đúng hay sai, đã mở ra một cánh cửa mà ít người ngờ tới.",
+          "emphasis": [],
+          "pause": 0.35
+        }
+      ],
+      "sfx": [],
+      "titles": [
+        {
+          "kind": "chapter",
+          "text": "VÌ SAO HỌ Ở GẦN VUA?",
+          "at": 0.4,
+          "duration": 3
+        }
+      ]
+    },
+    {
+      "id": "canh-6",
+      "environment": "dien-thiet-trieu",
+      "duration": 4,
+      "transition": {
+        "type": "zoom",
+        "duration": 0.9
+      },
+      "leadIn": 1,
+      "tail": 1,
+      "characters": [
+        {
+          "id": "quan-dai-than",
+          "position": {
+            "x": 500,
+            "y": 960
+          },
+          "scale": 1,
+          "facing": "right",
+          "mood": "confused",
+          "from": {
+            "x": -300,
+            "y": 960
+          },
+          "moveAt": 0,
+          "moveDuration": 3,
+          "actions": [
+            {
+              "preset": "raiseHand",
+              "at": {
+                "line": 1,
+                "edge": "start",
+                "offset": 0
+              },
+              "duration": 2,
+              "intensity": 1,
+              "delay": 0,
+              "easing": "easeInOut",
+              "loop": false
+            },
+            {
+              "preset": "confused",
+              "at": {
+                "line": 3,
+                "edge": "start",
+                "offset": 0
+              },
+              "duration": 2,
+              "intensity": 1,
+              "delay": 0,
+              "easing": "easeInOut",
+              "loop": false
+            }
+          ]
+        },
+        {
+          "id": "thai-giam-chinh",
+          "position": {
+            "x": 1000,
+            "y": 960
+          },
+          "scale": 1,
+          "facing": "left",
+          "mood": "neutral",
+          "moveAt": 0,
+          "moveDuration": 2,
+          "actions": [
+            {
+              "preset": "shrug",
+              "at": {
+                "line": 2,
+                "edge": "start",
+                "offset": 0
+              },
+              "duration": 2,
+              "intensity": 1,
+              "delay": 0,
+              "easing": "easeInOut",
+              "loop": false
+            }
+          ]
+        }
+      ],
+      "props": [
+        {
+          "id": "tau-chuong",
+          "asset": "tau-chuong",
+          "position": {
+            "x": 1350,
+            "y": 975
+          },
+          "scale": 1,
+          "depth": 1,
+          "order": "front"
+        },
+        {
+          "id": "ngai-vang",
+          "asset": "ngai-vang",
+          "position": {
+            "x": 1600,
+            "y": 930
+          },
+          "scale": 1,
+          "depth": 1,
+          "order": "behind"
+        }
+      ],
+      "shots": [
+        {
+          "preset": "staticWide",
+          "at": 0,
+          "intensity": 0.5
+        },
+        {
+          "preset": "medium",
+          "at": {
+            "line": 1,
+            "edge": "start",
+            "offset": 0
+          },
+          "intensity": 0.5,
+          "target": "quan-dai-than"
+        },
+        {
+          "preset": "medium",
+          "at": {
+            "line": 2,
+            "edge": "start",
+            "offset": 0
+          },
+          "intensity": 0.5,
+          "target": "thai-giam-chinh"
+        },
+        {
+          "preset": "closeUp",
+          "at": {
+            "line": 3,
+            "edge": "start",
+            "offset": 0
+          },
+          "intensity": 0.5,
+          "target": "tau-chuong"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "ke",
+          "text": "Hãy nhìn một buổi sáng nơi điện. Vị đại thần đứng ngoài, chờ được triệu kiến.",
+          "emphasis": [],
+          "pause": 0.35
+        },
+        {
+          "speaker": "quan-dai-than",
+          "text": "Xin công công thưa giúp, hạ quan có việc khẩn cần tâu lên bệ hạ.",
+          "emphasis": [],
+          "pause": 0.35
+        },
+        {
+          "speaker": "thai-giam-chinh",
+          "text": "Đại nhân cứ chờ một lát. Để tôi xem bệ hạ có tiện nghe hay không.",
+          "emphasis": [],
+          "pause": 0.35
+        },
+        {
+          "speaker": "ke",
+          "text": "Một câu nói giản dị, nhưng nói lên tất cả. Muốn gặp vua, phải đi qua người đứng cạnh vua.",
+          "emphasis": [],
+          "pause": 0.35
+        },
+        {
+          "speaker": "ke",
+          "text": "Tấu chương từ khắp nơi gửi về. Bản nào được dâng lên trước, bản nào để lại sau, đôi khi quyết định cả một vụ việc.",
+          "emphasis": [],
+          "pause": 0.35
+        },
+        {
+          "speaker": "ke",
+          "text": "Thái giám còn biết vua vui hay giận. Họ chọn đúng lúc, đúng lời để trình tâu.",
+          "emphasis": [],
+          "pause": 0.35
+        }
+      ],
+      "sfx": [],
+      "titles": [
+        {
+          "kind": "chapter",
+          "text": "CÁNH CỬA DẪN ĐẾN QUYỀN LỰC",
+          "at": 0.4,
+          "duration": 3
+        }
+      ]
+    },
+    {
+      "id": "canh-7",
+      "environment": "sanh-trong-co-cua-so-cham-hoa-va",
+      "duration": 4,
+      "transition": {
+        "type": "paperWipe",
+        "duration": 0.9
+      },
+      "leadIn": 1,
+      "tail": 1,
+      "characters": [
+        {
+          "id": "thai-giam-chinh",
+          "position": {
+            "x": 700,
+            "y": 960
+          },
+          "scale": 1,
+          "facing": "right",
+          "mood": "neutral",
+          "moveAt": 0,
+          "moveDuration": 2,
+          "actions": [
+            {
+              "preset": "reach",
+              "at": {
+                "line": 0,
+                "edge": "start",
+                "offset": 0
+              },
+              "duration": 2,
+              "intensity": 1,
+              "delay": 0,
+              "easing": "easeInOut",
+              "loop": false
+            },
+            {
+              "preset": "point",
+              "at": {
+                "line": 2,
+                "edge": "start",
+                "offset": 0
+              },
+              "duration": 2,
+              "intensity": 1,
+              "delay": 0,
+              "easing": "easeInOut",
+              "loop": false
+            }
+          ]
+        },
+        {
+          "id": "chim-hac",
+          "position": {
+            "x": 1650,
+            "y": 890
+          },
+          "scale": 1,
+          "facing": "left",
+          "mood": "neutral",
+          "moveAt": 0,
+          "moveDuration": 2,
+          "actions": [
+            {
+              "preset": "surprised",
+              "at": {
+                "line": 2,
+                "edge": "start",
+                "offset": 0
+              },
+              "duration": 1.5,
+              "intensity": 1,
+              "delay": 0,
+              "easing": "easeInOut",
+              "loop": false
+            }
+          ]
+        }
+      ],
+      "props": [
+        {
+          "id": "tau-chuong",
+          "asset": "tau-chuong",
+          "position": {
+            "x": 1200,
+            "y": 975
+          },
+          "scale": 1,
+          "depth": 1,
+          "order": "front"
+        }
+      ],
+      "shots": [
+        {
+          "preset": "staticWide",
+          "at": 0,
+          "intensity": 0.5
+        },
+        {
+          "preset": "closeUp",
+          "at": {
+            "line": 0,
+            "edge": "start",
+            "offset": 0
+          },
+          "intensity": 0.5,
+          "target": "tau-chuong"
+        },
+        {
+          "preset": "medium",
+          "at": {
+            "line": 2,
+            "edge": "start",
+            "offset": 0
+          },
+          "intensity": 0.5,
+          "target": "thai-giam-chinh"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "ke",
+          "text": "Thời nhà Minh, cơ quan Ty Lễ giám của thái giám có thể thay vua phê chữ đỏ lên tấu chương.",
+          "emphasis": [],
+          "pause": 0.35
+        },
+        {
+          "speaker": "ke",
+          "text": "Nghĩa là họ không chỉ chuyển lời. Họ góp phần quyết định điều gì sẽ trở thành mệnh lệnh.",
+          "emphasis": [],
+          "pause": 0.35
+        },
+        {
+          "speaker": "ke",
+          "text": "Quyền lực ấy không đến từ gươm giáo hay binh mã. Nó đến từ việc nghe trước, biết trước.",
+          "emphasis": [],
+          "pause": 0.35
+        },
+        {
+          "speaker": "ke",
+          "text": "Ai kiểm soát được con đường của thông tin, người đó có thể ảnh hưởng đến cả một triều đại.",
+          "emphasis": [],
+          "pause": 0.35
+        }
+      ],
+      "sfx": [],
+      "titles": [
+        {
+          "kind": "chapter",
+          "text": "QUYỀN LỰC TỪ THÔNG TIN",
+          "at": 0.4,
+          "duration": 3
+        }
+      ]
+    },
+    {
+      "id": "canh-8",
+      "environment": "dien-thiet-trieu",
+      "duration": 4,
+      "transition": {
+        "type": "inkReveal",
+        "duration": 0.9
+      },
+      "leadIn": 1,
+      "tail": 1,
+      "characters": [
+        {
+          "id": "thai-giam-chinh",
+          "position": {
+            "x": 500,
+            "y": 960
+          },
+          "scale": 1,
+          "facing": "right",
+          "mood": "neutral",
+          "moveAt": 0,
+          "moveDuration": 2,
+          "actions": [
+            {
+              "preset": "nod",
+              "at": {
+                "line": 2,
+                "edge": "start",
+                "offset": 0
+              },
+              "duration": 1.5,
+              "intensity": 1,
+              "delay": 0,
+              "easing": "easeInOut",
+              "loop": false
+            },
+            {
+              "preset": "happy",
+              "at": {
+                "line": 5,
+                "edge": "start",
+                "offset": 0
+              },
+              "duration": 2,
+              "intensity": 1,
+              "delay": 0,
+              "easing": "easeInOut",
+              "loop": false
+            }
+          ]
+        },
+        {
+          "id": "hoang-de",
+          "position": {
+            "x": 960,
+            "y": 960
+          },
+          "scale": 1,
+          "facing": "left",
+          "mood": "neutral",
+          "moveAt": 0,
+          "moveDuration": 2,
+          "actions": [
+            {
+              "preset": "shrug",
+              "at": {
+                "line": 2,
+                "edge": "start",
+                "offset": 0
+              },
+              "duration": 2,
+              "intensity": 1,
+              "delay": 0,
+              "easing": "easeInOut",
+              "loop": false
+            }
+          ]
+        },
+        {
+          "id": "quan-dai-than",
+          "position": {
+            "x": 1420,
+            "y": 960
+          },
+          "scale": 1,
+          "facing": "left",
+          "mood": "sad",
+          "moveAt": 0,
+          "moveDuration": 2,
+          "actions": [
+            {
+              "preset": "sad",
+              "at": {
+                "line": 6,
+                "edge": "start",
+                "offset": 0
+              },
+              "duration": 2.5,
+              "intensity": 1,
+              "delay": 0,
+              "easing": "easeInOut",
+              "loop": false
+            },
+            {
+              "preset": "angry",
+              "at": {
+                "line": 7,
+                "edge": "start",
+                "offset": 0
+              },
+              "duration": 2,
+              "intensity": 1,
+              "delay": 0,
+              "easing": "easeInOut",
+              "loop": false
+            }
+          ]
+        }
+      ],
+      "props": [
+        {
+          "id": "ngai-vang",
+          "asset": "ngai-vang",
+          "position": {
+            "x": 960,
+            "y": 930
+          },
+          "scale": 1,
+          "depth": 1,
+          "order": "behind"
+        }
+      ],
+      "shots": [
+        {
+          "preset": "staticWide",
+          "at": 0,
+          "intensity": 0.5
+        },
+        {
+          "preset": "medium",
+          "at": {
+            "line": 2,
+            "edge": "start",
+            "offset": 0
+          },
+          "intensity": 0.5,
+          "target": "hoang-de"
+        },
+        {
+          "preset": "medium",
+          "at": {
+            "line": 3,
+            "edge": "start",
+            "offset": 0
+          },
+          "intensity": 0.5,
+          "target": "thai-giam-chinh"
+        },
+        {
+          "preset": "dollyIn",
+          "at": {
+            "line": 6,
+            "edge": "start",
+            "offset": 0
+          },
+          "intensity": 0.5,
+          "target": "quan-dai-than"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "ke",
+          "text": "Vậy vì sao hoàng đế lại trao quyền cho họ? Có lẽ vì ngôi vua cũng rất cô độc.",
+          "emphasis": [],
+          "pause": 0.35
+        },
+        {
+          "speaker": "ke",
+          "text": "Nhiều vị vua lên ngôi khi còn nhỏ, hoặc chán ghét chính sự, nên giao việc cho người thân cận.",
+          "emphasis": [],
+          "pause": 0.35
+        },
+        {
+          "speaker": "hoang-de",
+          "text": "Những việc vụn vặt cứ để họ lo. Trẫm chỉ cần biết kết quả.",
+          "emphasis": [],
+          "pause": 0.35
+        },
+        {
+          "speaker": "ke",
+          "text": "Một câu giao việc tưởng vô hại. Nhưng ngày qua ngày, nó biến người phục vụ thành người điều khiển.",
+          "emphasis": [],
+          "pause": 0.35
+        },
+        {
+          "speaker": "ke",
+          "text": "Cuối thời Đông Hán, nhóm hoạn quan gọi là Thập thường thị từng thao túng triều đình.",
+          "emphasis": [],
+          "pause": 0.35
+        },
+        {
+          "speaker": "ke",
+          "text": "Đầu thế kỷ mười lăm, thái giám Trịnh Hòa lại được tin dùng để chỉ huy những đoàn thuyền vượt biển, bắt đầu từ năm 1405.",
+          "emphasis": [],
+          "pause": 0.35
+        },
+        {
+          "speaker": "ke",
+          "text": "Đó là mặt sáng. Nhưng cũng thời Minh, Lưu Cẩn và Ngụy Trung Hiền khiến triều chính rối loạn.",
+          "emphasis": [],
+          "pause": 0.35
+        },
+        {
+          "speaker": "ke",
+          "text": "Ngụy Trung Hiền quyền thế đến mức nhiều nơi đã lập đền thờ ông ngay khi còn sống.",
+          "emphasis": [],
+          "pause": 0.35
+        }
+      ],
+      "sfx": [],
+      "titles": [
+        {
+          "kind": "chapter",
+          "text": "VÌ SAO VUA TRAO QUYỀN?",
+          "at": 0.4,
+          "duration": 3
+        }
+      ]
+    },
+    {
+      "id": "canh-9",
+      "environment": "sanh-trong-co-cua-so-cham-hoa-va",
+      "duration": 4,
+      "transition": {
+        "type": "tornReveal",
+        "duration": 0.9
+      },
+      "leadIn": 1,
+      "tail": 1,
+      "characters": [
+        {
+          "id": "thai-giam-chinh",
+          "position": {
+            "x": 600,
+            "y": 960
+          },
+          "scale": 1,
+          "facing": "right",
+          "mood": "sad",
+          "moveAt": 0,
+          "moveDuration": 2,
+          "actions": [
+            {
+              "preset": "scared",
+              "at": {
+                "line": 1,
+                "edge": "start",
+                "offset": 0
+              },
+              "duration": 2,
+              "intensity": 1,
+              "delay": 0,
+              "easing": "easeInOut",
+              "loop": false
+            },
+            {
+              "preset": "sad",
+              "at": {
+                "line": 4,
+                "edge": "start",
+                "offset": 0
+              },
+              "duration": 3,
+              "intensity": 1,
+              "delay": 0,
+              "easing": "easeInOut",
+              "loop": false
+            }
+          ]
+        },
+        {
+          "id": "chim-hac",
+          "position": {
+            "x": 1700,
+            "y": 890
+          },
+          "scale": 1,
+          "facing": "left",
+          "mood": "neutral",
+          "moveAt": 0,
+          "moveDuration": 2,
+          "actions": [
+            {
+              "preset": "sad",
+              "at": {
+                "line": 6,
+                "edge": "start",
+                "offset": 0
+              },
+              "duration": 2,
+              "intensity": 1,
+              "delay": 0,
+              "easing": "easeInOut",
+              "loop": false
+            }
+          ]
+        }
+      ],
+      "props": [
+        {
+          "id": "tam-rem-cung",
+          "asset": "tam-rem-cung",
+          "position": {
+            "x": 600,
+            "y": 930
+          },
+          "scale": 1,
+          "depth": 1,
+          "order": "behind"
+        },
+        {
+          "id": "ngai-vang",
+          "asset": "ngai-vang",
+          "position": {
+            "x": 1250,
+            "y": 930
+          },
+          "scale": 1,
+          "depth": 1,
+          "order": "behind"
+        }
+      ],
+      "shots": [
+        {
+          "preset": "staticWide",
+          "at": 0,
+          "intensity": 0.5
+        },
+        {
+          "preset": "tiltDown",
+          "at": {
+            "line": 3,
+            "edge": "start",
+            "offset": 0
+          },
+          "intensity": 0.5,
+          "target": "ngai-vang"
+        },
+        {
+          "preset": "closeUp",
+          "at": {
+            "line": 4,
+            "edge": "start",
+            "offset": 0
+          },
+          "intensity": 0.5,
+          "target": "thai-giam-chinh"
+        },
+        {
+          "preset": "dollyOut",
+          "at": {
+            "line": 6,
+            "edge": "start",
+            "offset": 0
+          },
+          "intensity": 0.5
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "ke",
+          "text": "Nhưng quyền lực ấy chưa bao giờ thật sự thuộc về họ. Nó chỉ là thứ nhà vua cho mượn.",
+          "emphasis": [],
+          "pause": 0.35
+        },
+        {
+          "speaker": "ke",
+          "text": "Khi hoàng đế mất tín nhiệm, hoặc khi vị vua mới lên ngôi, mọi thứ có thể sụp đổ rất nhanh.",
+          "emphasis": [],
+          "pause": 0.35
+        },
+        {
+          "speaker": "ke",
+          "text": "Lưu Cẩn bị bắt rồi xử tử năm 1510. Ngụy Trung Hiền bị Sùng Trinh Đế trừng trị, rồi tự vẫn năm 1627.",
+          "emphasis": [],
+          "pause": 0.35
+        },
+        {
+          "speaker": "ke",
+          "text": "Chiếc ngai phía trước giờ đã trống. Người đứng sau tấm rèm bỗng nhận ra mình chẳng còn chỗ dựa nào.",
+          "emphasis": [],
+          "pause": 0.35
+        },
+        {
+          "speaker": "thai-giam-chinh",
+          "text": "Ngai vàng trống rồi. Và chẳng còn ai gọi đến tên tôi nữa.",
+          "emphasis": [],
+          "pause": 0.35
+        },
+        {
+          "speaker": "ke",
+          "text": "Họ không có gia tộc, không có đất đai vững chắc. Quyền lực của họ chỉ tồn tại nhờ một người.",
+          "emphasis": [],
+          "pause": 0.35
+        },
+        {
+          "speaker": "ke",
+          "text": "Khi người ấy quay lưng, họ mất tất cả.",
+          "emphasis": [],
+          "pause": 0.35
+        }
+      ],
+      "sfx": [],
+      "titles": [
+        {
+          "kind": "chapter",
+          "text": "CÁI GIÁ CỦA QUYỀN LỰC",
+          "at": 0.4,
+          "duration": 3
+        }
+      ]
+    },
+    {
+      "id": "canh-10",
+      "environment": "paper",
+      "duration": 4,
+      "transition": {
+        "type": "paperWipe",
+        "duration": 0.9
+      },
+      "leadIn": 1,
+      "tail": 4,
+      "characters": [],
+      "props": [],
+      "shots": [
+        {
+          "preset": "staticWide",
+          "at": 0,
+          "intensity": 0.5
+        },
+        {
+          "preset": "dollyIn",
+          "at": {
+            "line": 3,
+            "edge": "start",
+            "offset": 0
+          },
+          "intensity": 0.5
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "ke",
+          "text": "Thái giám không có ngai vàng, không có dòng dõi hoàng tộc, nhưng một số người lại có thể tiến rất gần đến quyền lực tối cao.",
+          "emphasis": [],
+          "pause": 0.35
+        },
+        {
+          "speaker": "ke",
+          "text": "Bởi trong hoàng cung, người nắm giữ quyền lực không phải lúc nào cũng là người ngồi trên ngai vàng.",
+          "emphasis": [],
+          "pause": 0.35
+        },
+        {
+          "speaker": "ke",
+          "text": "Đôi khi, đó lại là người đứng ngay bên cạnh.",
+          "emphasis": [],
+          "pause": 0.35
+        },
+        {
+          "speaker": "ke",
+          "text": "Theo bạn, quyền lực đến từ chức vị, hay từ sự gần gũi với người nắm quyền? Hãy để lại ý kiến ở phần bình luận.",
+          "emphasis": [],
+          "pause": 0.35
+        }
+      ],
+      "sfx": [],
+      "titles": [
+        {
+          "kind": "chapter",
+          "text": "TỔNG KẾT",
+          "at": 0.4,
+          "duration": 3
+        },
+        {
+          "kind": "moral",
+          "text": "Trong hoàng cung, người nắm quyền lực không phải lúc nào cũng là người ngồi trên ngai vàng, mà đôi khi là người đứng ngay bên cạnh.",
+          "at": {
+            "line": 3,
+            "edge": "end",
+            "offset": 0
+          },
+          "duration": 3.5
+        }
+      ]
+    }
+  ]
+}

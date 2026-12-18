@@ -32,9 +32,6 @@ function facePose(f: (typeof FACES)[number], animal: boolean): Pose {
 }
 
 const PROP_VIEW: Record<string, { x: number; y: number; scale: number }> = {
-  elephant: { x: 645, y: 670, scale: 1 },
-  tree: { x: 640, y: 680, scale: 1 },
-  basket: { x: 640, y: 560, scale: 3 },
 }
 
 export function Sheet({ kind, id, rig }: SheetProps) {

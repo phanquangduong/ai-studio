@@ -1,0 +1,620 @@
+{
+  "input": {
+    "idea": "Thái giám Trung Hoa – Những người đứng sau bức rèm quyền lực\nThông điệp chính: Thái giám vốn là những người phục vụ trong hoàng cung, nhưng nhờ vị trí gần gũi với hoàng đế, khả năng tiếp cận thông tin và sự tín nhiệm của nhà vua, một bộ phận trong số họ đã có thể bước vào trung tâm quyền lực chính trị.\nNhững người đứng sau bức rèm cung nguy nga, hoàng đế ngồi trên ngai vàng, các thái giám đứng hai bên. Mở đầu bằng nghịch lý: những người không có ngai vàng nhưng lại có thể tiếp cận người nắm quyền tối cao.\nCuộc sống của thái giám trong cung Những thái giám phục vụ hoàng đế, mang thức ăn, truyền thư, trông coi cung điện. Minh họa vị trí đặc biệt và những công việc thường ngày của họ.\nCánh cửa dẫn đến quyền lực Thái giám đứng cạnh hoàng đế, cầm tấu chương và truyền đạt thông tin. Phía xa là các quan đại thần đang chờ được triệu kiến. Hình ảnh thể hiện quyền lực đến từ sự tiếp cận và kiểm soát thông tin.\nCái giá của quyền lực Một thái giám đứng phía sau tấm rèm, ngai vàng phía trước đã trống. Không khí trầm lắng, thể hiện sự mong manh của quyền lực khi mất đi sự tín nhiệm của hoàng đế.\n2. Tóm tắt nội dung theo diễn biến\nPhần\tNội dung chính\tThời lượng\n1\tGiới thiệu nghịch lý quyền lực của thái giám\t45 giây\n2\tThái giám là ai, cuộc sống trong cung\t1 phút 05 giây\n3\tVì sao họ có cơ hội tiếp cận hoàng đế?\t1 phút 20 giây\n4\tQuyền lực đến từ thông tin và sự tín nhiệm\t1 phút 25 giây\n5\tVì sao hoàng đế trao quyền cho thái giám?\t1 phút 25 giây\n6\tSự mong manh của quyền lực thái giám\t1 phút 10 giây\n7\tTổng kết và câu hỏi tương tác\t30 giây\n3. Thông điệp kết thúc video\nThái giám không có ngai vàng, không có dòng dõi hoàng tộc, nhưng một số người lại có thể tiến rất gần đến quyền lực tối cao.\n\nBởi trong hoàng cung, người nắm giữ quyền lực không phải lúc nào cũng là người ngồi trên ngai vàng. Đôi khi, đó lại là người đứng ngay bên cạnh.",
+    "seconds": 480,
+    "audience": "",
+    "refs": [
+      "ref-1.jpg",
+      "ref-2.jpg",
+      "ref-3.jpg",
+      "ref-4.jpg"
+    ]
+  },
+  "voices": [
+    {
+      "id": "clone-8c043812",
+      "label": "Vui vẻ"
+    },
+    {
+      "id": "Adam bựa",
+      "label": "Adam bựa (Nam · Bắc · Phong cách tự nhiên)"
+    },
+    {
+      "id": "Trúc Ly",
+      "label": "Trúc Ly (Nữ · Bắc · Phong cách tự nhiên)"
+    },
+    {
+      "id": "Thiện Minh",
+      "label": "Thiện Minh (Nam · Bắc · Phong cách kể chuyện)"
+    },
+    {
+      "id": "Mai Anh",
+      "label": "Mai Anh (Nữ · Bắc · Phong cách tin tức)"
+    },
+    {
+      "id": "Hải Đăng",
+      "label": "Hải Đăng (Nam · Bắc · Phong cách tự nhiên)"
+    },
+    {
+      "id": "Thùy Dung",
+      "label": "Thùy Dung (Nữ · Nam · Phong cách tin tức)"
+    },
+    {
+      "id": "Thiền Tâm Đức",
+      "label": "Thiền Tâm Đức (Nam · Bắc · Phong cách kể chuyện)"
+    },
+    {
+      "id": "Ngọc Huyền",
+      "label": "Ngọc Huyền (Nữ · Bắc · Giọng đọc tự nhiên)"
+    },
+    {
+      "id": "Quang Sơn",
+      "label": "Quang Sơn (Nam · Trung · Phong cách tự nhiên)"
+    },
+    {
+      "id": "Ngọc Trân",
+      "label": "Ngọc Trân (Nữ · Trung · Phong cách tự nhiên)"
+    },
+    {
+      "id": "Minh Đức",
+      "label": "Minh Đức (Nam · Bắc · Phong cách tin tức)"
+    },
+    {
+      "id": "Phạm Tuyên",
+      "label": "Phạm Tuyên (Nam · Bắc · Phong cách tự nhiên)"
+    },
+    {
+      "id": "Thái Sơn",
+      "label": "Thái Sơn (Nam · Nam · Phong cách kể chuyện)"
+    },
+    {
+      "id": "Xuân Vĩnh",
+      "label": "Xuân Vĩnh (Nam · Bắc · Phong cách tự nhiên)"
+    },
+    {
+      "id": "Thanh Bình",
+      "label": "Thanh Bình (Nam · Bắc · Phong cách kể chuyện)"
+    },
+    {
+      "id": "Ngọc Linh",
+      "label": "Ngọc Linh (Nữ · Bắc · Phong cách kể chuyện)"
+    },
+    {
+      "id": "Đoan Trang",
+      "label": "Đoan Trang (Nữ · Bắc · Phong cách tự nhiên)"
+    },
+    {
+      "id": "Thục Đoan",
+      "label": "Thục Đoan (Nữ · Nam · Phong cách kể chuyện)"
+    },
+    {
+      "id": "Minh Triết",
+      "label": "Minh Triết (Nam · Nam · Phong cách tin tức)"
+    },
+    {
+      "id": "Mỹ Duyên",
+      "label": "Mỹ Duyên (Nữ · Nam · Phong cách đọc truyện)"
+    },
+    {
+      "id": "Quỳnh Anh",
+      "label": "Quỳnh Anh (Nữ · Bắc · Phong cách đọc truyện)"
+    },
+    {
+      "id": "Đức Trí",
+      "label": "Đức Trí (Nam · Nam · Phong cách đọc truyện)"
+    },
+    {
+      "id": "Kim Thanh",
+      "label": "Kim Thanh (Nữ · Nam · Phong cách đọc truyện)"
+    },
+    {
+      "id": "Adam",
+      "label": "Adam (Nam · Nam · Giọng đọc tự nhiên)"
+    },
+    {
+      "id": "Quốc Tuấn",
+      "label": "Quốc Tuấn (Nam · Bắc · Phong cách tự nhiên)"
+    }
+  ],
+  "title": "Thái giám Trung Hoa – Những người đứng sau bức rèm quyền lực",
+  "plan": {
+    "note": "Kho hình hiện đang trống nên không có mục nào dùng thay được. Truyện không nêu triều đại cụ thể. Các ảnh minh họa theo phong cách nhà Thanh (mũ quan, áo dài, chuỗi hạt), nên tôi mô tả theo hướng đó. Nếu video nói về triều đại khác (Minh, Đường, Hán...) thì cần chỉnh lại trang phục. Người kể chuyện không được liệt kê. Cảnh \"Cái giá của quyền lực\" cần ngai vàng trống và tấm rèm, đã có ở mục bối cảnh và đạo cụ.",
+    "elements": [
+      {
+        "type": "character",
+        "key": "hoang-de",
+        "name": "Hoàng đế",
+        "kind": "human",
+        "description": "Nam, khoảng 40-50 tuổi, dáng đầy đặn, uy nghiêm, mặt nghiêm nghị, ria mép. Đội mũ triều đình màu đỏ có ngọc trang trí ở giữa, đuôi tóc bím rủ hai bên vai. Mặc long bào vàng thêu rồng xanh và mây, cổ và cổ tay áo xanh lam, thắt đai da có khóa tròn. Ngồi trên ngai vàng.",
+        "similar": "",
+        "difference": "",
+        "asset": "hoang-de",
+        "created": "hoang-de"
+      },
+      {
+        "type": "character",
+        "key": "thai-giam-chinh",
+        "name": "Thái giám thân cận",
+        "kind": "human",
+        "description": "Nam trung niên, mặt nhẵn không râu, dáng khom nhẹ, cung kính. Đội mũ tròn đen có nút nhỏ trên đỉnh. Mặc áo dài màu cam gạch, cổ áo đen, thắt đai đen. Dùng cho thái giám đứng cạnh hoàng đế, trình tấu chương, truyền đạt thông tin và đứng sau rèm.",
+        "similar": "",
+        "difference": "",
+        "asset": "thai-giam-than-can",
+        "created": "thai-giam-than-can"
+      },
+      {
+        "type": "character",
+        "key": "thai-giam-phuc-vu",
+        "name": "Thái giám phục vụ",
+        "kind": "human",
+        "description": "Nam, trẻ hơn hoặc trung niên, mặt nhẵn không râu. Đội mũ cánh cao màu nâu xám, mặc áo dài cam vàng, tạp dề xanh ngọc thắt ngang eo, tay khoanh trước ngực. Làm việc thường ngày: bưng thức ăn, đưa thư, canh giữ cung điện. Khác thái giám thân cận ở mũ cao và tạp dề xanh.",
+        "similar": "",
+        "difference": "",
+        "asset": "thai-giam-phuc-vu",
+        "created": "thai-giam-phuc-vu"
+      },
+      {
+        "type": "character",
+        "key": "quan-dai-than",
+        "name": "Quan đại thần",
+        "kind": "human",
+        "description": "Nam, 45-60 tuổi, vẻ nghiêm nghị, có người để râu dê. Đội mũ tròn đen. Mặc áo dài xám xanh hoặc nâu đỏ, cổ áo đen, đeo chuỗi hạt dài trên ngực. Đứng chờ được triệu kiến. Khác thái giám ở chuỗi hạt, râu và màu áo trầm.",
+        "similar": "",
+        "difference": "",
+        "asset": "quan-dai-than",
+        "created": "quan-dai-than"
+      },
+      {
+        "type": "environment",
+        "key": "cung-dien-hoang-hon",
+        "name": "Sân cung điện hoàng thành",
+        "kind": "none",
+        "description": "Sân lát gạch rộng ngoài trời trong hoàng cung Trung Hoa, ánh hoàng hôn vàng cam, sương mỏng. Cột đỏ khắc rồng vàng, mái ngói vàng cong, lan can đá trắng, đèn lồng treo. Có chim hạc đứng ở sân.",
+        "similar": "",
+        "difference": "",
+        "asset": "san-cung-dien-hoang-thanh",
+        "created": "san-cung-dien-hoang-thanh"
+      },
+      {
+        "type": "environment",
+        "key": "dien-thien-ngai-vang",
+        "name": "Điện thiết triều",
+        "kind": "none",
+        "description": "Nội điện cung đình nền vàng ấm, có ngai vàng chạm khắc ở giữa. Hai bên là cột, bình sứ và bàn gỗ đen. Có tấm rèm để thái giám đứng phía sau. Dùng cho cảnh hoàng đế tiếp quan và cảnh ngai vàng trống.",
+        "similar": "",
+        "difference": "",
+        "asset": "dien-thiet-trieu",
+        "created": "dien-thiet-trieu"
+      },
+      {
+        "type": "environment",
+        "key": "hanh-lang-cung-tuong-do",
+        "name": "Hẻm cung giữa hai bức tường đỏ",
+        "kind": "none",
+        "description": "Con đường lát xám hẹp giữa hai bức tường cung đỏ cam cao. Phía xa thấy mái ngói cung điện, cành cây khô, trời xanh ngọc có chim trắng bay. Dùng cho cảnh sinh hoạt hằng ngày của thái giám.",
+        "similar": "",
+        "difference": "",
+        "asset": "hem-cung-giua-hai-buc-tuong-do",
+        "created": "hem-cung-giua-hai-buc-tuong-do"
+      },
+      {
+        "type": "environment",
+        "key": "sanh-trong-anh-sang",
+        "name": "Sảnh trong có cửa sổ chạm hoa văn",
+        "kind": "none",
+        "description": "Sảnh cung điện tối ấm, nền đá phiến, cửa chính ở giữa sáng rực. Hai bên là cửa sổ gỗ chạm hoa văn. Đèn lồng treo trần. Dùng cho cảnh trầm lắng khi mất tín nhiệm.",
+        "similar": "",
+        "difference": "",
+        "asset": "sanh-trong-co-cua-so-cham-hoa-va",
+        "created": "sanh-trong-co-cua-so-cham-hoa-va"
+      },
+      {
+        "type": "prop",
+        "key": "tau-chuong",
+        "name": "Tấu chương",
+        "kind": "none",
+        "description": "Cuộn giấy trắng ngà viết chữ Hán, cuốn một đầu. Thái giám cầm để truyền đạt giữa quan và hoàng đế.",
+        "similar": "",
+        "difference": "",
+        "asset": "tau-chuong",
+        "created": "tau-chuong"
+      },
+      {
+        "type": "prop",
+        "key": "quat-long-vu",
+        "name": "Quạt lông lớn",
+        "kind": "none",
+        "description": "Quạt hình lá lớn màu nâu vàng, cán gỗ dài. Là đồ nghi trượng đứng cạnh hoàng đế.",
+        "similar": "",
+        "difference": "",
+        "asset": "quat-long-lon",
+        "created": "quat-long-lon"
+      },
+      {
+        "type": "prop",
+        "key": "ngai-vang",
+        "name": "Ngai vàng",
+        "kind": "none",
+        "description": "Ghế rồng chạm khắc cầu kỳ, màu vàng đồng, tay vịn cong. Có cảnh ngai để trống.",
+        "similar": "",
+        "difference": "",
+        "asset": "ngai-vang",
+        "created": "ngai-vang"
+      },
+      {
+        "type": "prop",
+        "key": "rem-cung",
+        "name": "Tấm rèm cung",
+        "kind": "none",
+        "description": "Rèm vải lụa dày màu đỏ sẫm hoặc vàng, viền thêu, rủ từ trần xuống. Che chỗ thái giám đứng phía sau.",
+        "similar": "",
+        "difference": "",
+        "asset": "tam-rem-cung",
+        "created": "tam-rem-cung"
+      },
+      {
+        "type": "prop",
+        "key": "binh-su",
+        "name": "Bình sứ xanh trắng",
+        "kind": "none",
+        "description": "Bình sứ cổ cao hoa văn xanh lam trên nền trắng, đặt trên bàn gỗ đen.",
+        "similar": "",
+        "difference": "",
+        "asset": "binh-su-xanh-trang",
+        "created": "binh-su-xanh-trang"
+      },
+      {
+        "type": "character",
+        "key": "chim-hac",
+        "name": "Chim hạc",
+        "kind": "creature",
+        "description": "Hạc trắng cổ dài, chân cao, lông đuôi và cánh đen xám, đứng yên hoặc bước chậm trong sân cung. Chỉ là chi tiết trang trí không khí.",
+        "similar": "",
+        "difference": "",
+        "asset": "chim-hac",
+        "created": "chim-hac"
+      }
+    ]
+  },
+  "script": {
+    "title": "Thái giám Trung Hoa – Những người đứng sau bức rèm quyền lực",
+    "note": "Chim hạc chỉ là chi tiết trang trí nên không có lời thoại. Các mốc lịch sử dùng ở đây là Thập thường thị cuối Đông Hán, Trịnh Hòa từ năm 1405, Lưu Cẩn bị xử tử năm 1510 và Ngụy Trung Hiền tự vẫn năm 1627. Bạn nên đối chiếu lại với nguồn của mình trước khi phát hành. Lời thoại của hoàng đế, thái giám và quan đại thần là hư cấu để minh họa, không phải câu nói có thật trong sử sách. Độ dài lời thoại ước tính khoảng 1.100 từ.",
+    "moral": "Trong hoàng cung, người nắm quyền lực không phải lúc nào cũng là người ngồi trên ngai vàng, mà đôi khi là người đứng ngay bên cạnh.",
+    "narratorVoice": "Thiện Minh",
+    "characters": [
+      {
+        "key": "hoang-de",
+        "name": "Hoàng đế",
+        "voice": "Đức Trí",
+        "asset": "hoang-de"
+      },
+      {
+        "key": "thai-giam-chinh",
+        "name": "Thái giám thân cận",
+        "voice": "Xuân Vĩnh",
+        "asset": "thai-giam-than-can"
+      },
+      {
+        "key": "thai-giam-phuc-vu",
+        "name": "Thái giám phục vụ",
+        "voice": "Hải Đăng",
+        "asset": "thai-giam-phuc-vu"
+      },
+      {
+        "key": "quan-dai-than",
+        "name": "Quan đại thần",
+        "voice": "Quang Sơn",
+        "asset": "quan-dai-than"
+      },
+      {
+        "key": "chim-hac",
+        "name": "Chim hạc",
+        "voice": "Phạm Tuyên",
+        "asset": "chim-hac"
+      }
+    ],
+    "scenes": [
+      {
+        "setting": "paper",
+        "summary": "Mở đầu bằng nghịch lý: những người không có ngai vàng nhưng lại khiến cả triều đình dè chừng.",
+        "label": "",
+        "props": [],
+        "lines": [
+          {
+            "speaker": "ke",
+            "text": "Có một nhóm người không bao giờ ngồi lên ngai vàng. Họ không mang họ vua, cũng chẳng phải con cháu hoàng tộc."
+          },
+          {
+            "speaker": "ke",
+            "text": "Vậy mà có lúc, họ khiến cả triều đình phải dè chừng. Họ là thái giám."
+          },
+          {
+            "speaker": "ke",
+            "text": "Làm sao những người phục vụ trong cung lại có thể bước vào trung tâm quyền lực? Câu chuyện bắt đầu từ phía sau một tấm rèm."
+          }
+        ]
+      },
+      {
+        "setting": "dien-thiet-trieu",
+        "summary": "Cảnh buổi chầu: hoàng đế trên ngai vàng, thái giám lặng lẽ đứng hai bên sau rèm cung.",
+        "label": "HOÀNG CUNG TRUNG HOA",
+        "props": [
+          "ngai-vang",
+          "tam-rem-cung",
+          "quat-long-lon"
+        ],
+        "lines": [
+          {
+            "speaker": "ke",
+            "text": "Hãy tưởng tượng một buổi chầu trong hoàng cung. Hoàng đế ngồi trên ngai vàng, uy nghiêm, bách quan cúi đầu."
+          },
+          {
+            "speaker": "ke",
+            "text": "Nhưng nhìn kỹ hơn, hai bên ngai luôn có những bóng áo lặng lẽ đứng chờ, phía sau tấm rèm cung."
+          },
+          {
+            "speaker": "ke",
+            "text": "Họ không có ngai vàng. Nhưng họ lại đứng gần người nắm quyền tối cao hơn bất kỳ vị quan nào."
+          }
+        ]
+      },
+      {
+        "setting": "san-cung-dien-hoang-thanh",
+        "summary": "Giới thiệu thái giám là ai và vì sao họ vào cung.",
+        "label": "THÁI GIÁM LÀ AI?",
+        "props": [],
+        "lines": [
+          {
+            "speaker": "ke",
+            "text": "Thái giám, hay hoạn quan, là những nam nhân sống và làm việc trong hoàng cung, phục vụ nhà vua và hậu cung."
+          },
+          {
+            "speaker": "ke",
+            "text": "Nhiều người vào cung từ khi còn trẻ, vì gia cảnh nghèo khó, hoặc vì bị đưa đi sau những cuộc chiến."
+          },
+          {
+            "speaker": "ke",
+            "text": "Họ phải chịu một thủ tục đau đớn, và từ đó gần như không còn đường quay về cuộc sống bên ngoài."
+          },
+          {
+            "speaker": "ke",
+            "text": "Cánh cổng cung điện đóng lại sau lưng họ. Cả cuộc đời giờ đây gắn liền với những bức tường đỏ."
+          }
+        ]
+      },
+      {
+        "setting": "hem-cung-giua-hai-buc-tuong-do",
+        "summary": "Công việc thường ngày của thái giám: bưng thức ăn, đưa thư, canh giữ cung điện.",
+        "label": "MỘT NGÀY TRONG CUNG",
+        "props": [
+          "binh-su-xanh-trang"
+        ],
+        "lines": [
+          {
+            "speaker": "ke",
+            "text": "Ngày của họ bắt đầu khi trời còn chưa sáng. Người bưng thức ăn, người đưa thư, người canh giữ cung điện."
+          },
+          {
+            "speaker": "thai-giam-phuc-vu",
+            "text": "Thưa, bữa sáng đã chuẩn bị xong. Xin để nô tài mang vào cho bệ hạ."
+          },
+          {
+            "speaker": "ke",
+            "text": "Họ bước đi nhẹ nhàng, nói năng khẽ khàng, và học cách không bao giờ làm phiền chủ nhân."
+          },
+          {
+            "speaker": "ke",
+            "text": "Phần lớn thái giám cả đời chỉ làm những việc nhỏ ấy. Nhưng chính những việc nhỏ lại đặt họ rất gần hoàng đế."
+          }
+        ]
+      },
+      {
+        "setting": "sanh-trong-co-cua-so-cham-hoa-va",
+        "summary": "Vì sao thái giám có cơ hội tiếp cận hoàng đế mà quan ngoại triều không có.",
+        "label": "VÌ SAO HỌ Ở GẦN VUA?",
+        "props": [
+          "tam-rem-cung"
+        ],
+        "lines": [
+          {
+            "speaker": "ke",
+            "text": "Hoàng đế sống sau nhiều lớp tường cung. Quan ngoài triều muốn gặp vua phải theo nghi lễ chặt chẽ."
+          },
+          {
+            "speaker": "ke",
+            "text": "Còn thái giám thì khác. Họ có mặt khi vua thức dậy, khi dùng bữa, khi đọc sách, cả khi vua mệt mỏi."
+          },
+          {
+            "speaker": "ke",
+            "text": "Lâu ngày, sự quen thuộc sinh ra tín nhiệm. Có khi vua nói chuyện với họ nhiều hơn với bất kỳ vị quan nào."
+          },
+          {
+            "speaker": "ke",
+            "text": "Hơn nữa, quan ngoại triều có gia tộc, có bè phái. Nhà vua luôn phải đề phòng họ."
+          },
+          {
+            "speaker": "ke",
+            "text": "Thái giám thì không con cháu nối dõi, không dòng họ phía sau. Vua dễ nghĩ rằng họ chỉ biết trông cậy vào mình."
+          },
+          {
+            "speaker": "hoang-de",
+            "text": "Triều thần ai cũng có phe cánh riêng. Còn những người này, trẫm là chỗ dựa duy nhất của họ."
+          },
+          {
+            "speaker": "ke",
+            "text": "Niềm tin ấy, dù đúng hay sai, đã mở ra một cánh cửa mà ít người ngờ tới."
+          }
+        ]
+      },
+      {
+        "setting": "dien-thiet-trieu",
+        "summary": "Thái giám cầm tấu chương, quan đại thần chờ triệu kiến: quyền lực đến từ việc kiểm soát thông tin.",
+        "label": "CÁNH CỬA DẪN ĐẾN QUYỀN LỰC",
+        "props": [
+          "tau-chuong",
+          "ngai-vang"
+        ],
+        "lines": [
+          {
+            "speaker": "ke",
+            "text": "Hãy nhìn một buổi sáng nơi điện. Vị đại thần đứng ngoài, chờ được triệu kiến."
+          },
+          {
+            "speaker": "quan-dai-than",
+            "text": "Xin công công thưa giúp, hạ quan có việc khẩn cần tâu lên bệ hạ."
+          },
+          {
+            "speaker": "thai-giam-chinh",
+            "text": "Đại nhân cứ chờ một lát. Để tôi xem bệ hạ có tiện nghe hay không."
+          },
+          {
+            "speaker": "ke",
+            "text": "Một câu nói giản dị, nhưng nói lên tất cả. Muốn gặp vua, phải đi qua người đứng cạnh vua."
+          },
+          {
+            "speaker": "ke",
+            "text": "Tấu chương từ khắp nơi gửi về. Bản nào được dâng lên trước, bản nào để lại sau, đôi khi quyết định cả một vụ việc."
+          },
+          {
+            "speaker": "ke",
+            "text": "Thái giám còn biết vua vui hay giận. Họ chọn đúng lúc, đúng lời để trình tâu."
+          }
+        ]
+      },
+      {
+        "setting": "sanh-trong-co-cua-so-cham-hoa-va",
+        "summary": "Quyền lực đến từ thông tin và sự tín nhiệm; ví dụ Ty Lễ giám thời Minh.",
+        "label": "QUYỀN LỰC TỪ THÔNG TIN",
+        "props": [
+          "tau-chuong"
+        ],
+        "lines": [
+          {
+            "speaker": "ke",
+            "text": "Thời nhà Minh, cơ quan Ty Lễ giám của thái giám có thể thay vua phê chữ đỏ lên tấu chương."
+          },
+          {
+            "speaker": "ke",
+            "text": "Nghĩa là họ không chỉ chuyển lời. Họ góp phần quyết định điều gì sẽ trở thành mệnh lệnh."
+          },
+          {
+            "speaker": "ke",
+            "text": "Quyền lực ấy không đến từ gươm giáo hay binh mã. Nó đến từ việc nghe trước, biết trước."
+          },
+          {
+            "speaker": "ke",
+            "text": "Ai kiểm soát được con đường của thông tin, người đó có thể ảnh hưởng đến cả một triều đại."
+          }
+        ]
+      },
+      {
+        "setting": "dien-thiet-trieu",
+        "summary": "Vì sao hoàng đế trao quyền cho thái giám; mặt sáng và mặt tối qua các ví dụ lịch sử.",
+        "label": "VÌ SAO VUA TRAO QUYỀN?",
+        "props": [
+          "ngai-vang"
+        ],
+        "lines": [
+          {
+            "speaker": "ke",
+            "text": "Vậy vì sao hoàng đế lại trao quyền cho họ? Có lẽ vì ngôi vua cũng rất cô độc."
+          },
+          {
+            "speaker": "ke",
+            "text": "Nhiều vị vua lên ngôi khi còn nhỏ, hoặc chán ghét chính sự, nên giao việc cho người thân cận."
+          },
+          {
+            "speaker": "hoang-de",
+            "text": "Những việc vụn vặt cứ để họ lo. Trẫm chỉ cần biết kết quả."
+          },
+          {
+            "speaker": "ke",
+            "text": "Một câu giao việc tưởng vô hại. Nhưng ngày qua ngày, nó biến người phục vụ thành người điều khiển."
+          },
+          {
+            "speaker": "ke",
+            "text": "Cuối thời Đông Hán, nhóm hoạn quan gọi là Thập thường thị từng thao túng triều đình."
+          },
+          {
+            "speaker": "ke",
+            "text": "Đầu thế kỷ mười lăm, thái giám Trịnh Hòa lại được tin dùng để chỉ huy những đoàn thuyền vượt biển, bắt đầu từ năm 1405."
+          },
+          {
+            "speaker": "ke",
+            "text": "Đó là mặt sáng. Nhưng cũng thời Minh, Lưu Cẩn và Ngụy Trung Hiền khiến triều chính rối loạn."
+          },
+          {
+            "speaker": "ke",
+            "text": "Ngụy Trung Hiền quyền thế đến mức nhiều nơi đã lập đền thờ ông ngay khi còn sống."
+          }
+        ]
+      },
+      {
+        "setting": "sanh-trong-co-cua-so-cham-hoa-va",
+        "summary": "Ngai vàng trống, thái giám đứng sau rèm: quyền lực mong manh khi mất tín nhiệm.",
+        "label": "CÁI GIÁ CỦA QUYỀN LỰC",
+        "props": [
+          "tam-rem-cung",
+          "ngai-vang"
+        ],
+        "lines": [
+          {
+            "speaker": "ke",
+            "text": "Nhưng quyền lực ấy chưa bao giờ thật sự thuộc về họ. Nó chỉ là thứ nhà vua cho mượn."
+          },
+          {
+            "speaker": "ke",
+            "text": "Khi hoàng đế mất tín nhiệm, hoặc khi vị vua mới lên ngôi, mọi thứ có thể sụp đổ rất nhanh."
+          },
+          {
+            "speaker": "ke",
+            "text": "Lưu Cẩn bị bắt rồi xử tử năm 1510. Ngụy Trung Hiền bị Sùng Trinh Đế trừng trị, rồi tự vẫn năm 1627."
+          },
+          {
+            "speaker": "ke",
+            "text": "Chiếc ngai phía trước giờ đã trống. Người đứng sau tấm rèm bỗng nhận ra mình chẳng còn chỗ dựa nào."
+          },
+          {
+            "speaker": "thai-giam-chinh",
+            "text": "Ngai vàng trống rồi. Và chẳng còn ai gọi đến tên tôi nữa."
+          },
+          {
+            "speaker": "ke",
+            "text": "Họ không có gia tộc, không có đất đai vững chắc. Quyền lực của họ chỉ tồn tại nhờ một người."
+          },
+          {
+            "speaker": "ke",
+            "text": "Khi người ấy quay lưng, họ mất tất cả."
+          }
+        ]
+      },
+      {
+        "setting": "paper",
+        "summary": "Tổng kết thông điệp và đặt câu hỏi tương tác cho người xem.",
+        "label": "TỔNG KẾT",
+        "props": [],
+        "lines": [
+          {
+            "speaker": "ke",
+            "text": "Thái giám không có ngai vàng, không có dòng dõi hoàng tộc, nhưng một số người lại có thể tiến rất gần đến quyền lực tối cao."
+          },
+          {
+            "speaker": "ke",
+            "text": "Bởi trong hoàng cung, người nắm giữ quyền lực không phải lúc nào cũng là người ngồi trên ngai vàng."
+          },
+          {
+            "speaker": "ke",
+            "text": "Đôi khi, đó lại là người đứng ngay bên cạnh."
+          },
+          {
+            "speaker": "ke",
+            "text": "Theo bạn, quyền lực đến từ chức vị, hay từ sự gần gũi với người nắm quyền? Hãy để lại ý kiến ở phần bình luận."
+          }
+        ]
+      }
+    ]
+  },
+  "approved": "5ac43b32525ff304",
+  "built": "5ac43b32525ff304",
+  "boardApproved": "d21e28519de07b34"
+}

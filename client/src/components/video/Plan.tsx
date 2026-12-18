@@ -59,7 +59,7 @@ export function PlanPanel({ story, busy, onApprove, onRevise }: {
           <div className="flex flex-wrap items-start gap-3">
             <Thumb item={similar} />
             <p className="min-w-48 flex-1 text-muted-foreground">
-              Có sẵn “{similar.name}”: {similar.description}.{e.difference && ` Khác với truyện: ${e.difference}`}
+              Có sẵn “{similar.name}”: {similar.description}.{e.difference && ` Khác với nội dung: ${e.difference}`}
             </p>
           </div>
         )}

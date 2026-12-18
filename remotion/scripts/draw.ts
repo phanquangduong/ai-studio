@@ -59,8 +59,15 @@ const humanSchema = z.object({
 
 type OnText = (length: number) => void
 
-async function request(system: string, text: string, schema: z.ZodObject, onText: OnText) {
-  return (await ask({ model: MODEL, system, content: [{ type: 'text', text }], schema, onText })).raw
+export type RefImage = { type: 'image'; source: { type: 'base64'; media_type: string; data: string } }
+
+const REF_NOTE = 'Kèm theo là ảnh tham chiếu do người dùng cung cấp. Dùng ảnh nào khớp với hình đang vẽ (khuôn mặt, trang phục, màu sắc, bố cục) làm mẫu rồi vẽ lại theo phong cách giấy cắt; ảnh không liên quan thì bỏ qua. Không sao chép nguyên ảnh.'
+
+async function request(system: string, text: string, schema: z.ZodObject, onText: OnText, images: RefImage[] = []) {
+  const content = images.length
+    ? [...images, { type: 'text', text: `${REF_NOTE}\n\n${text}` }]
+    : [{ type: 'text', text }]
+  return (await ask({ model: MODEL, system, content: content as never, schema, onText })).raw
 }
 
 const json = (file: string, value: unknown) => {
@@ -80,10 +87,10 @@ const render = (group: string) =>
     stdio: ['ignore', jsonMode ? 'ignore' : 'inherit', 'inherit'],
   })
 
-type Target = { id: string; name: string; description: string }
+type Target = { id: string; name: string; description: string; images?: RefImage[] }
 
-export async function drawHuman({ id, name, description }: Target, onText: OnText) {
-  const raw = await request(HUMAN, `Vẽ toàn bộ nhân vật "${name}": ${description}\nMặt đất trong khung handL / handR ở y = 234.`, humanSchema, onText)
+export async function drawHuman({ id, name, description, images }: Target, onText: OnText) {
+  const raw = await request(HUMAN, `Vẽ toàn bộ nhân vật "${name}": ${description}\nMặt đất trong khung handL / handR ở y = 234.`, humanSchema, onText, images)
   const { summary: _, ...drawn } = cleanResponse(raw, SECTION_KEYS)
   const { colors, sections } = humanSchema.pick({ colors: true, sections: true }).parse(raw)
   const hex = (c: string, fallback: string) => (/^#[0-9a-f]{6}$/i.test(c) ? c.toLowerCase() : fallback)
@@ -100,18 +107,18 @@ export async function drawHuman({ id, name, description }: Target, onText: OnTex
   render(`character-${id}`)
 }
 
-export async function drawCreature({ id, name, description }: Target, onText: OnText, current?: string) {
+export async function drawCreature({ id, name, description, images }: Target, onText: OnText, current?: string) {
   const text = `Vẽ "${name}": ${description}${current ? `\n\nHình hiện tại, giữ nguyên những gì mô tả không đổi:\n${current}` : ''}`
-  const drawing = cleanCreature(await request(CREATURE, text, creatureSchema, onText))
+  const drawing = cleanCreature(await request(CREATURE, text, creatureSchema, onText, images))
   backup(creatureFile(id), id)
   json(creatureFile(id), drawing)
   register('character', id, { name, kind: 'creature', description })
   render(`character-${id}`)
 }
 
-export async function drawEnvironment({ id, name, description }: Target, onText: OnText, current?: EnvironmentDrawing) {
+export async function drawEnvironment({ id, name, description, images }: Target, onText: OnText, current?: EnvironmentDrawing) {
   const text = `Vẽ bối cảnh "${name}": ${description}${current ? `\n\nHình hiện tại, giữ nguyên những gì mô tả không đổi:\n${JSON.stringify(current)}` : ''}`
-  const drawing = cleanEnvironment(await request(ENVIRONMENT, text, environmentSchema, onText))
+  const drawing = cleanEnvironment(await request(ENVIRONMENT, text, environmentSchema, onText, images))
   backup(environmentFile(id), id)
   json(environmentFile(id), drawing)
   register('environment', id, {
@@ -121,9 +128,9 @@ export async function drawEnvironment({ id, name, description }: Target, onText:
   render(`environment-${id}`)
 }
 
-export async function drawProp({ id, name, description }: Target, onText: OnText, current?: PropDrawing) {
+export async function drawProp({ id, name, description, images }: Target, onText: OnText, current?: PropDrawing) {
   const text = `Vẽ đạo cụ "${name}": ${description}${current ? `\n\nHình hiện tại, giữ nguyên những gì mô tả không đổi:\n${JSON.stringify(current)}` : ''}`
-  const drawing = cleanProp(await request(PROP, text, propSchema, onText))
+  const drawing = cleanProp(await request(PROP, text, propSchema, onText, images))
   const box = bounds(drawing.shapes)
   backup(propFile(id), id)
   json(propFile(id), drawing)

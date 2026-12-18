@@ -46,14 +46,13 @@ const PARTS: Record<string, string> = {
   body: 'Thân áo', 'upper-arm': 'Tay áo', forearm: 'Cẳng tay, bàn tay', leg: 'Chân', head: 'Đầu, mặt', hat: 'Mũ / tóc', beard: 'Râu',
   brow: 'Lông mày', glasses: 'Kính', back: 'Đồ đeo lưng', 'hand-left': 'Đồ cầm tay trái', 'hand-right': 'Đồ cầm tay phải',
   eyes: 'Mắt', mouth: 'Miệng',
-  sky: 'Bầu trời', sun: 'Mặt trời', cloud: 'Mây', mountains: 'Núi xa', hills: 'Đồi', village: 'Nhà và tre', ground: 'Mặt đất',
+  sky: 'Bầu trời', sun: 'Mặt trời', cloud: 'Mây', mountains: 'Núi xa', hills: 'Đồi', ground: 'Mặt đất',
   'foreground-left': 'Cỏ phía trước', 'foreground-right': 'Cỏ phía trước', leaf: 'Lá rơi', backdrop: 'Phông mở đầu / kết',
-  elephant: 'Voi', tree: 'Cây', basket: 'Rổ',
   armL: 'Chân trước / cánh', armR: 'Chân trước / cánh', foreL: 'Chân trước', foreR: 'Chân trước', legL: 'Chân sau', legR: 'Chân sau',
   tail: 'Đuôi', far: 'Cảnh xa', near: 'Cảnh giữa', front: 'Tiền cảnh', prop: 'Đạo cụ',
 }
 /** Tên bộ phận của một file hình, ví dụ assets/characters/x/eyes/open.svg → "Mắt". */
 export function partName(file: string): string {
   const folder = basename(file.slice(0, file.lastIndexOf('/')))
-  return (folder === 'eyes' || folder === 'mouth' || folder === 'elephant' ? PARTS[folder] : PARTS[basename(file, '.svg')]) ?? 'Khác'
+  return (folder === 'eyes' || folder === 'mouth' ? PARTS[folder] : PARTS[basename(file, '.svg')]) ?? 'Khác'
 }

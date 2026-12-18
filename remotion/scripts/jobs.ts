@@ -59,7 +59,7 @@ function assetJobs(project: Project, theme: Theme): Job[] {
   const rigs = loadRigs(project)
   const unique = (list: string[]) => [...new Set(list)]
   const characterName = (c: string) => Object.values(project.cast).find((m) => m.character === c)?.name ?? c
-  const envNames: Record<string, string> = { village: 'Làng quê', paper: 'Phông tiêu đề / kết' }
+  const envNames: Record<string, string> = { paper: 'Phông tiêu đề / kết' }
   const job = (group: string, label: string, kind: Kind, id: string): Job => ({
     group,
     label,

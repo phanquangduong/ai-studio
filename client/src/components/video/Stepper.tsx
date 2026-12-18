@@ -1,17 +1,18 @@
-import { Check, Clapperboard, FileText, Film, Image, Layers, Lightbulb, Package, Volume2 } from 'lucide-react'
+import { Check } from 'lucide-react'
+import { BoardIcon, ClapperIcon, IdeaIcon, LayersIcon, PictureIcon, PublishIcon, ScriptIcon, VoiceIcon } from '@/components/ColorIcons'
 
 export const STEPS = [
-  { label: 'Ý tưởng', icon: Lightbulb },
-  { label: 'Kịch bản', icon: FileText },
-  { label: 'Storyboard', icon: Film },
-  { label: 'Âm thanh', icon: Volume2 },
-  { label: 'Hình ảnh', icon: Image },
-  { label: 'Dựng cảnh', icon: Clapperboard },
-  { label: 'Ráp, hậu kỳ', icon: Layers },
-  { label: 'Xuất bản', icon: Package },
+  { label: 'Ý tưởng', icon: IdeaIcon },
+  { label: 'Kịch bản', icon: ScriptIcon },
+  { label: 'Storyboard', icon: BoardIcon },
+  { label: 'Giọng đọc', icon: VoiceIcon },
+  { label: 'Hình ảnh', icon: PictureIcon },
+  { label: 'Dựng cảnh', icon: ClapperIcon },
+  { label: 'Ráp & phụ đề', icon: LayersIcon },
+  { label: 'Xuất bản', icon: PublishIcon },
 ]
 
-/** `done[i]` = bước i đã xong. Chỉ bấm được tới bước đầu tiên chưa xong. */
+/** Thanh tab 8 bước. `done[i]` = bước i đã xong. Chỉ bấm được tới bước đầu tiên chưa xong. */
 export function Stepper({ done, current, active, onSelect }: {
   done: boolean[]
   current: number
@@ -19,28 +20,31 @@ export function Stepper({ done, current, active, onSelect }: {
   onSelect: (step: number) => void
 }) {
   return (
-    <ol className="mt-3 flex overflow-x-auto py-1">
+    <ol className="flex gap-2 overflow-x-auto rounded-2xl border bg-primary/15 p-2 shadow-md">
       {STEPS.map(({ label, icon: Icon }, i) => {
         const locked = i > current
         const finished = done[i] && !locked
+        const selected = i === active
         return (
-          <li key={label} className="relative flex min-w-20 flex-1 flex-col items-center">
-            {i > 0 && <span className={`absolute top-4 right-1/2 h-px w-full ${locked ? 'bg-border' : 'bg-primary'}`} />}
+          <li key={label} className="min-w-[5.5rem] flex-1">
             <button
               type="button"
               disabled={locked}
-              aria-current={i === active ? 'step' : undefined}
+              aria-current={selected ? 'step' : undefined}
               onClick={() => onSelect(i)}
-              className="group relative z-10 flex flex-col items-center gap-1.5"
+              className={`relative flex w-full flex-col items-center gap-1 rounded-xl px-2 py-2.5 text-sm transition
+                ${selected
+                  ? 'bg-brand font-bold text-primary-foreground shadow-md ring-2 ring-primary/60'
+                  : 'bg-card hover:bg-card hover:shadow disabled:opacity-50 disabled:hover:shadow-none'}`}
             >
-              <span className={`flex size-8 items-center justify-center rounded-full border text-sm font-medium
-                ${finished ? 'border-primary bg-primary text-primary-foreground' : 'bg-card group-disabled:text-muted-foreground'}
-                ${i === active ? 'ring-3 ring-ring/50' : ''}`}>
-                {finished ? <Check className="size-4" /> : i + 1}
-              </span>
-              <Icon className="size-4 text-muted-foreground group-disabled:opacity-45" />
-              <span className={`text-center text-xs group-disabled:opacity-45 ${i === active ? 'font-semibold' : ''}`}>{label}</span>
-              {i === current && !done[i] && <span className="rounded-full border px-2 text-[10px] whitespace-nowrap">Bạn đang ở đây</span>}
+              <Icon className="size-9 drop-shadow-sm" />
+              <span className="whitespace-nowrap">{i + 1}. {label}</span>
+              {finished && (
+                <span className="absolute top-1 right-1 flex size-4 items-center justify-center rounded-full bg-emerald-500 text-white">
+                  <Check className="size-3" />
+                </span>
+              )}
+              {i === current && !done[i] && !selected && <span className="absolute -top-1 right-1 size-2.5 rounded-full bg-primary ring-2 ring-card" />}
             </button>
           </li>
         )

@@ -63,7 +63,8 @@ export type Script = {
   moral: string
   narratorVoice: string
   characters: { key: string; name: string; voice: string; asset: string }[]
-  scenes: { setting: string; summary: string; props: string[]; lines: { speaker: string; text: string }[] }[]
+  /** label: nhãn thời gian / địa điểm hiện ở góc trên trái đầu cảnh ("NĂM 1718"); rỗng nếu không có */
+  scenes: { setting: string; summary: string; label?: string; props: string[]; lines: { speaker: string; text: string }[] }[]
 }
 
 const oneOf = (values: string[]) => (values.length ? z.enum(values as [string, ...string[]]) : z.string())
@@ -80,6 +81,7 @@ export const scriptSchema = (characters: string[], settings: string[], props: st
       z.object({
         setting: oneOf(settings),
         summary: z.string().describe('chuyện gì xảy ra trong cảnh'),
+        label: z.string().describe('nhãn ngắn ở góc màn hình khi đổi mốc thời gian hoặc địa điểm, viết HOA, ví dụ "NĂM 1718", "12 NĂM TRƯỚC", "NỘI VỤ PHỦ"; cảnh không đổi mốc thì để rỗng'),
         props: z.array(oneOf(props)),
         lines: z.array(z.object({ speaker: z.string().describe(`key nhân vật, hoặc "${NARRATOR}" là người kể`), text: z.string() })),
       }),
@@ -96,6 +98,7 @@ const looseScript = z.object({
     z.object({
       setting: z.string(),
       summary: z.string(),
+      label: z.string().default(''),
       props: z.array(z.string()),
       lines: z.array(z.object({ speaker: z.string(), text: z.string() })),
     }),
@@ -119,6 +122,7 @@ export function cleanScript(raw: unknown, plan: Plan, defaultVoice: string): Scr
   const scenes = script.scenes.map((s) => ({
     setting: settings.includes(s.setting) ? s.setting : PAPER,
     summary: s.summary,
+    label: s.label.trim().slice(0, 40),
     props: [...new Set(s.props)].filter((p) => props.includes(p)),
     lines: s.lines.map((l) => ({ speaker: l.speaker, text: l.text.trim() })).filter((l) => l.text && speakers.has(l.speaker)),
   }))
@@ -158,7 +162,7 @@ export type Staging = z.infer<ReturnType<typeof stagingSchema>>
 
 const clamp = (n: number, min: number, max: number) => Math.max(min, Math.min(max, Number.isFinite(n) ? n : min))
 const SUBTITLE_COLORS = ['#e0a458', '#a3bd7b', '#e58a70', '#f2c14e', '#8fb8d8', '#c9a0dc']
-const BUILTIN_Y: Record<string, number> = { elephant: 925, tree: 850, basket: 975 }
+const BUILTIN_Y: Record<string, number> = {}
 
 /**
  * propHeights: chiều cao đạo cụ trong kho, để biết vật nhỏ (đặt trước nhân vật) hay vật lớn (đặt sau).
@@ -181,7 +185,7 @@ export function assemble(
     const height = heights[script.characters.find((c) => c.key === key)!.asset]
     return height && height < 300 ? 890 : 960
   }
-  const isSmall = (asset: string) => asset === 'basket' || (propHeights[asset] ?? Infinity) < 220
+  const isSmall = (asset: string) => (propHeights[asset] ?? Infinity) < 220
 
   const scenes = script.scenes.map((scene, s) => {
     const plan = staging.scenes[s]
@@ -201,7 +205,6 @@ export function assemble(
         x: clamp(plan?.props.find((p) => p.asset === asset)?.x ?? 1400, 150, 1770),
         y: BUILTIN_Y[asset] ?? (isSmall(asset) ? 975 : 930),
       },
-      ...(asset === 'tree' && { depth: 0.8 }),
       ...(isSmall(asset) && { order: 'front' as const }),
     }))
     const targets = new Set<string>([...actors.map((a) => a.key), ...scene.props])
@@ -213,6 +216,7 @@ export function assemble(
 
     const titles = [
       ...(s === 0 ? [{ kind: 'chapter' as const, text: script.title, at: 0.6, duration: 3 }] : []),
+      ...(scene.label ? [{ kind: 'chapter' as const, text: scene.label, at: s === 0 ? 4 : 0.4, duration: 3 }] : []),
       ...(s === script.scenes.length - 1 && script.moral && last >= 0
         ? [{ kind: 'moral' as const, text: script.moral, at: { line: last, edge: 'end' as const }, duration: 3.5 }]
         : []),

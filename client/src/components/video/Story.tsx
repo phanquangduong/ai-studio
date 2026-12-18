@@ -1,39 +1,95 @@
-import { Check, Plus, RefreshCw, Save, Sparkles, Trash2 } from 'lucide-react'
-import { useState } from 'react'
-import type { BoardScene, Idea, Script, Story } from '@/api/video'
+import { Check, ImagePlus, Plus, RefreshCw, Save, Sparkles, Trash2, X } from 'lucide-react'
+import { useRef, useState } from 'react'
+import type { BoardScene, Idea, RefImage, Script, Story } from '@/api/video'
 import { ClaudeTag } from '@/components/video/ClaudeTag'
 import { Alert, AlertDescription } from '@/components/ui/alert'
 import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
+import { Select, SelectContent, SelectGroup, SelectItem, SelectLabel, SelectTrigger, SelectValue } from '@/components/ui/select'
 import { Textarea } from '@/components/ui/textarea'
 
-const SELECT = 'h-8 rounded-lg border border-input bg-background px-2 text-sm disabled:opacity-50'
+
+const MAX_MINUTES = 30
+const MAX_IMAGES = 4
+
+/** Thu nhỏ về tối đa 1280px, JPEG: đủ để Claude nhìn rõ mà không nặng. */
+async function toJpeg(file: File): Promise<string> {
+  const bitmap = await createImageBitmap(file)
+  const scale = Math.min(1, 1280 / Math.max(bitmap.width, bitmap.height))
+  const canvas = document.createElement('canvas')
+  canvas.width = Math.round(bitmap.width * scale)
+  canvas.height = Math.round(bitmap.height * scale)
+  const ctx = canvas.getContext('2d')!
+  ctx.fillStyle = '#fff'
+  ctx.fillRect(0, 0, canvas.width, canvas.height)
+  ctx.drawImage(bitmap, 0, 0, canvas.width, canvas.height)
+  return canvas.toDataURL('image/jpeg', 0.85)
+}
 
 export function IdeaForm({ busy, onCreate }: { busy: boolean; onCreate: (idea: Idea) => void }) {
   const [idea, setIdea] = useState('')
-  const [seconds, setSeconds] = useState(60)
-  const [audience, setAudience] = useState('trẻ em')
+  const [minutes, setMinutes] = useState('1')
+  /** data URL JPEG của các ảnh minh họa */
+  const [images, setImages] = useState<string[]>([])
+  const [imageError, setImageError] = useState<string | null>(null)
+  const picker = useRef<HTMLInputElement>(null)
+  const value = Number(minutes.replace(',', '.'))
+  const validLength = Number.isFinite(value) && value >= 1 / 3 && value <= MAX_MINUTES
+  async function addImages(files: FileList | null) {
+    setImageError(null)
+    const picked = [...(files ?? [])].filter((f) => f.type.startsWith('image/')).slice(0, MAX_IMAGES - images.length)
+    try {
+      const added = await Promise.all(picked.map(toJpeg))
+      setImages((list) => [...list, ...added])
+    } catch {
+      setImageError('Không đọc được ảnh này. Hãy thử file JPG hoặc PNG.')
+    }
+    if (picker.current) picker.current.value = ''
+  }
+  const refs: RefImage[] = images.map((url) => ({ type: 'image/jpeg', data: url.slice(url.indexOf(',') + 1) }))
   return (
     <div className="flex flex-col gap-3">
       <Textarea className="max-h-96" value={idea} disabled={busy} aria-label="Ý tưởng"
-        placeholder="Ví dụ: người cha dặn hai con đào vườn tìm kho báu, nhờ vậy vườn cây sai quả."
+        placeholder="Ví dụ: Cuộc sống của cung nữ thời Thanh: tuyển tú nữ năm 13 tuổi, quy tắc trong cung và vì sao nhiều người không bao giờ được ra khỏi cung."
         onChange={(e) => setIdea(e.target.value)} />
       <div className="flex flex-wrap items-center gap-3 text-sm">
         <label className="flex items-center gap-2">Độ dài
-          <select className={SELECT} value={seconds} disabled={busy} onChange={(e) => setSeconds(Number(e.target.value))}>
-            {[30, 45, 60, 90, 120].map((s) => <option key={s} value={s}>~{s} giây</option>)}
-          </select>
+          <Input className="w-24" type="number" inputMode="decimal" min={0.5} max={MAX_MINUTES} step={0.5} value={minutes}
+            disabled={busy} aria-invalid={!validLength} onChange={(e) => setMinutes(e.target.value)} />
+          phút
         </label>
-        <label className="flex items-center gap-2">Khán giả
-          <Input className="w-40" value={audience} maxLength={100} disabled={busy} onChange={(e) => setAudience(e.target.value)} />
-        </label>
+        {!validLength && <span className="text-destructive">Nhập từ 0,5 đến {MAX_MINUTES} phút</span>}
+      </div>
+      <div className="flex flex-col gap-2">
+        <div className="flex flex-wrap items-center gap-2">
+          <input ref={picker} type="file" accept="image/*" multiple hidden onChange={(e) => addImages(e.target.files)} />
+          <Button type="button" variant="outline" disabled={busy || images.length >= MAX_IMAGES} onClick={() => picker.current?.click()}>
+            <ImagePlus /> Thêm ảnh minh họa
+          </Button>
+          <span className="text-sm text-muted-foreground">Tối đa {MAX_IMAGES} ảnh. Claude xem ảnh để vẽ nhân vật và bối cảnh cho giống.</span>
+        </div>
+        {imageError && <p role="alert" className="text-sm text-destructive">{imageError}</p>}
+        {images.length > 0 && (
+          <ul className="flex flex-wrap gap-2">
+            {images.map((src, i) => (
+              <li key={src.slice(-40) + i} className="relative">
+                <img src={src} alt={`Ảnh minh họa ${i + 1}`} className="size-24 rounded-lg border object-cover" />
+                <button type="button" aria-label={`Bỏ ảnh ${i + 1}`} disabled={busy}
+                  className="absolute -top-1.5 -right-1.5 flex size-5 items-center justify-center rounded-full bg-destructive text-white shadow"
+                  onClick={() => setImages((list) => list.filter((_, n) => n !== i))}>
+                  <X className="size-3" />
+                </button>
+              </li>
+            ))}
+          </ul>
+        )}
       </div>
       <p className="text-sm text-muted-foreground">
-        Claude liệt kê nhân vật, bối cảnh, đạo cụ đúng như trong truyện để bạn duyệt trước khi vẽ và viết kịch bản.
+        Claude liệt kê nhân vật, bối cảnh, đạo cụ đúng theo nội dung để bạn duyệt trước khi vẽ và viết kịch bản.
       </p>
       <div className="flex flex-wrap items-center gap-2">
-        <Button disabled={busy || idea.trim().length < 5} onClick={() => onCreate({ idea: idea.trim(), seconds, audience })}>
-          <Sparkles /> Phân tích truyện
+        <Button disabled={busy || !validLength || idea.trim().length < 5} onClick={() => onCreate({ idea: idea.trim(), seconds: Math.round(value * 60), audience: '', ...(refs.length && { images: refs }) })}>
+          <Sparkles /> Phân tích nội dung
         </Button>
         <ClaudeTag />
       </div>
@@ -58,10 +114,25 @@ export function ScriptEditor({ story, busy, onSave, onApprove, onRevise }: {
     change(draft)
     setScript(draft)
   }
+  // nhóm giọng như ô chọn giọng ở Text to Speech; dự án cũ chưa có nhóm thì hiện một danh sách
+  const voiceGroups = [...story.voices.reduce((map, v) => {
+    const group = v.group ?? ''
+    return map.set(group, [...(map.get(group) ?? []), v])
+  }, new Map<string, Story['voices']>())]
+  const voiceItems = Object.fromEntries(story.voices.map((v) => [v.id, v.label]))
+  const speakerItems = Object.fromEntries(speakers.map((p) => [p.key, p.name]))
   const voiceSelect = (value: string, label: string, onChange: (voice: string) => void) => (
-    <select className={`${SELECT} min-w-0 flex-1`} aria-label={label} value={value} disabled={busy} onChange={(e) => onChange(e.target.value)}>
-      {story.voices.map((v) => <option key={v.id} value={v.id}>{v.label}</option>)}
-    </select>
+    <Select items={voiceItems} value={value} disabled={busy} onValueChange={(v) => v && onChange(v as string)}>
+      <SelectTrigger className="w-full min-w-0 flex-1" aria-label={label}><SelectValue /></SelectTrigger>
+      <SelectContent>
+        {voiceGroups.map(([group, items]) => (
+          <SelectGroup key={group}>
+            {group && <SelectLabel>{group}</SelectLabel>}
+            {items.map((v) => <SelectItem key={v.id} value={v.id}>{v.label}</SelectItem>)}
+          </SelectGroup>
+        ))}
+      </SelectContent>
+    </Select>
   )
 
   return (
@@ -93,14 +164,18 @@ export function ScriptEditor({ story, busy, onSave, onApprove, onRevise }: {
             <Button size="icon-sm" variant="ghost" aria-label={`Xoá cảnh ${s + 1}`} disabled={busy || script.scenes.length < 2}
               onClick={() => edit((d) => { d.scenes.splice(s, 1) })}><Trash2 /></Button>
           </div>
+          <Input aria-label={`Nhãn thời gian / địa điểm cảnh ${s + 1}`} placeholder="Nhãn góc màn hình, ví dụ: NĂM 1718 (để trống nếu không cần)"
+            value={scene.label ?? ''} maxLength={40} disabled={busy}
+            onChange={(e) => edit((d) => { d.scenes[s].label = e.target.value })} />
           <Textarea className="min-h-10 text-muted-foreground" aria-label={`Nội dung cảnh ${s + 1}`} value={scene.summary} disabled={busy}
             onChange={(e) => edit((d) => { d.scenes[s].summary = e.target.value })} />
           {scene.lines.map((line, i) => (
             <div key={i} className="flex items-start gap-2">
-              <select className={`${SELECT} w-32 shrink-0`} aria-label="Người nói" value={line.speaker} disabled={busy}
-                onChange={(e) => edit((d) => { d.scenes[s].lines[i].speaker = e.target.value })}>
-                {speakers.map((p) => <option key={p.key} value={p.key}>{p.name}</option>)}
-              </select>
+              <Select items={speakerItems} value={line.speaker} disabled={busy}
+                onValueChange={(v) => v && edit((d) => { d.scenes[s].lines[i].speaker = v as string })}>
+                <SelectTrigger className="w-40 shrink-0" aria-label="Người nói"><SelectValue /></SelectTrigger>
+                <SelectContent>{speakers.map((p) => <SelectItem key={p.key} value={p.key}>{p.name}</SelectItem>)}</SelectContent>
+              </Select>
               <Textarea className="min-h-8 py-1" aria-label="Lời thoại" value={line.text} disabled={busy}
                 onChange={(e) => edit((d) => { d.scenes[s].lines[i].text = e.target.value })} />
               <Button size="icon-sm" variant="ghost" aria-label="Xoá câu" disabled={busy}

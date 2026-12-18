@@ -21,7 +21,8 @@
     "written": "tsx scripts/written.ts",
     "voices": "tsx scripts/audio.ts",
     "theme": "tsx scripts/theme.ts",
-    "story": "tsx scripts/story.ts"
+    "story": "tsx scripts/story.ts",
+    "assets:list": "tsx scripts/list-assets.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "1.21.0",

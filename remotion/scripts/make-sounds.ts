@@ -61,15 +61,6 @@ wav('whoosh', make(0.8, (t) => {
   return low * Math.sin((t / 0.8) * Math.PI) ** 2
 }), 0.5)
 wav('pop', make(0.18, (t) => Math.sin(2 * Math.PI * (300 * t + 1400 * t * t)) * Math.exp(-t * 26)), 0.6)
-wav('knock', make(0.25, (t) => (Math.sin(2 * Math.PI * 170 * t) + rnd() * 0.3) * Math.exp(-t * 30)), 0.7)
 wav('chime', make(1.6, (t) => [880, 1318.5, 1760].reduce((s, f, k) => s + Math.sin(2 * Math.PI * f * t) / (k + 1), 0) * Math.exp(-t * 3)), 0.5)
-let ph = 0
-wav('elephant', make(1.3, (t) => {
-  const f = 330 + 190 * Math.sin(Math.min(1, t * 1.6) * Math.PI) + Math.sin(2 * Math.PI * 17 * t) * 24
-  ph += f / SR
-  const saw = 2 * (ph % 1) - 1
-  return (saw * 0.7 + rnd() * 0.15) * Math.min(1, t * 12) * Math.min(1, (1.3 - t) * 4)
-}), 0.45)
-wav('laugh', make(1.2, (t) => Math.sin(2 * Math.PI * (520 - 90 * t) * t) * Math.max(0, Math.sin(2 * Math.PI * 5 * t)) * (1 - t / 1.2)), 0.25)
 
 console.log('Đã sinh âm thanh vào', DIR)

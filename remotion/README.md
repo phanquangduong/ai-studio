@@ -1,15 +1,15 @@
 # remotion: Premium Motion Graphics Engine
 
-Dựng video hoạt hình giấy cắt từ JSON. Demo: `projects/thay-boi-xem-voi` → `out/thay-boi-xem-voi.mp4`.
+Dựng video hoạt hình giấy cắt từ JSON. Mỗi dự án nằm ở `projects/<dự-án>` và render ra `out/<dự-án>.mp4`.
 
 ```bash
 npm install
-npm run audio -- thay-boi-xem-voi      # tạo giọng (cần server/ chạy: uv run dev)
-npm run validate -- thay-boi-xem-voi   # schema, tham chiếu, asset, audio
-npm run review -- thay-boi-xem-voi     # ảnh duyệt trong out/review/
-npm run approve -- thay-boi-xem-voi --stage=assets      # rồi --stage=storyboard; --item=<ảnh> để duyệt từng ảnh
-npm run movie -- thay-boi-xem-voi      # 1080p; --scale=1 là 720p, --scale=3 là 4K
-npm run generate -- thay-boi-xem-voi   # audio + kiểm tra + render
+npm run audio -- <dự-án>      # tạo giọng (cần server/ chạy: uv run dev)
+npm run validate -- <dự-án>   # schema, tham chiếu, asset, audio
+npm run review -- <dự-án>     # ảnh duyệt trong out/review/
+npm run approve -- <dự-án> --stage=assets      # rồi --stage=storyboard; --item=<ảnh> để duyệt từng ảnh
+npm run movie -- <dự-án>      # 1080p; --scale=1 là 720p, --scale=3 là 4K
+npm run generate -- <dự-án>   # audio + kiểm tra + render
 npm run dev                            # Remotion Studio
 npm run assets                         # sinh lại hình và âm thanh
 ```

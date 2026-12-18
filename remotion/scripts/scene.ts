@@ -105,7 +105,7 @@ Hai người nói chuyện thì quay mặt vào nhau (bên trái quay right, bê
 Thở, chớp mắt, nhép miệng và bước đi đã tự động, không cần thêm.
 Không đổi được lời thoại, tiêu đề, bối cảnh, hình dáng nhân vật; nếu được yêu cầu thì ghi rõ trong summary.
 Nhân vật dùng được: ${actors.map(([key, c]) => `${key} (${c.name})`).join(', ')}.
-Đạo cụ dùng được (asset): ${Object.keys(PROP_FILES).map((p) => `${p} (${nameOf('prop', p)})`).join(', ')}. elephant rất to (rộng khoảng 700).`
+Đạo cụ dùng được (asset): ${Object.keys(PROP_FILES).map((p) => `${p} (${nameOf('prop', p)})`).join(', ')}.`
   const lines = scene.lines.map((l, i) => `${i}. ${name(l.speaker)}: ${l.text}`).join('\n') || '(cảnh không có lời thoại)'
   const text = `Bối cảnh: ${scene.environment}
 Lời thoại (số thứ tự dùng cho "line"):

@@ -217,7 +217,7 @@ export default function TextToSpeech() {
               </div>
             )}
 
-            <div className="grid gap-5 sm:grid-cols-2">
+            <div className="grid gap-5">
               <div className="flex flex-col gap-2">
                 <Label>Giọng đọc</Label>
                 <Select items={voiceItems} value={voiceId} onValueChange={(v) => v && selectVoice(v)}>

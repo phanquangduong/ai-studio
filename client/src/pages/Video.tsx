@@ -73,7 +73,7 @@ function ImageCard({ item, src, stage, busy, running, onZoom, onApprove, onRevok
   const edited = (item.sections ?? []).filter((s) => draft[s.key]?.trim() && draft[s.key].trim() !== s.value)
   const changes = Object.fromEntries(edited.map((s) => [s.key, draft[s.key].trim()]))
   return (
-    <div className={`flex flex-col overflow-hidden rounded-lg border bg-card ${approved ? 'border-primary' : ''}`}>
+    <div className={`flex flex-col overflow-hidden rounded-xl border bg-card shadow-sm ${approved ? 'border-primary' : ''}`}>
       <button type="button" className="relative" aria-label={`Phóng to ${item.label}`} onClick={() => onZoom({ ...item, src })}>
         <img src={src} alt={`${item.group} - ${item.label}`} loading="lazy" className="aspect-video w-full object-cover" />
         {working && (
@@ -152,7 +152,7 @@ function Gallery({ items, stage, src, tools, ...actions }: Actions & {
       {groups.map((group) => (
         <div key={group} className="flex flex-col gap-2">
           <h3 className="text-sm font-medium">{group}</h3>
-          <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+          <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {items.filter((i) => i.group === group).map((item) => (
               <ImageCard key={item.file} item={item} src={src(item)} stage={stage} {...actions} />
             ))}
@@ -202,9 +202,8 @@ export default function Video() {
     try {
       const list = await fetchProjects()
       setProjects(list)
-      const id = list.find((p) => p.id === 'thay-boi-xem-voi')?.id ?? list[0]?.id ?? ''
-      setProjectId((current) => current || id)
-      if (!id) setCreating(true)
+      // mặc định không chọn dự án nào; chưa có dự án thì mở form tạo mới
+      if (!list.length) setCreating(true)
     } catch (err) {
       setError((err as Error).message)
     }
@@ -475,11 +474,11 @@ export default function Video() {
 
   function panel() {
     if (step === 0)
-      return stepCard('1. Ý tưởng', 'Claude đọc truyện, bạn duyệt nhân vật và bối cảnh, rồi Claude viết kịch bản.',
+      return stepCard('1. Ý tưởng', 'Claude đọc chủ đề, bạn duyệt nhân vật và bối cảnh, rồi Claude viết kịch bản.',
         <>
           {story ? (
             <p className="text-sm whitespace-pre-line">{story.input.idea}
-              <span className="text-muted-foreground">{'\n'}~{story.input.seconds} giây · {story.input.audience}</span>
+              <span className="text-muted-foreground">{'\n'}~{Math.round((story.input.seconds / 60) * 10) / 10} phút</span>
             </p>
           ) : written ? handwritten : <IdeaForm busy={busy} onCreate={create} />}
           {story && !story.script && (
@@ -534,9 +533,9 @@ export default function Video() {
     if (!ready) return null
     if (step === 3)
       return stepCard(
-        <>4. Âm thanh {!ready.audioReady ? <Badge variant="outline">Cần tạo</Badge>
+        <>4. Giọng đọc {!ready.audioReady ? <Badge variant="outline">Cần tạo</Badge>
           : ready.audio?.approved ? <Badge><Check /> Đã duyệt</Badge> : <Badge variant="outline">Chưa duyệt</Badge>}</>,
-        `Tạo bằng VieNeu-TTS theo lời thoại.${ready.seconds && ready.audioReady ? ` Video dài ${ready.seconds.toFixed(1)} giây.` : ''}`,
+        `Giọng đọc tạo bằng VieNeu-TTS theo lời thoại, chọn giọng cho từng nhân vật.${ready.seconds && ready.audioReady ? ` Video dài ${ready.seconds.toFixed(1)} giây.` : ''}`,
         ready.audio ? (
           <AudioPanel
             key={projectId}
@@ -555,8 +554,8 @@ export default function Video() {
     if (step === 5) return reviewCard('storyboard', '6. Dựng cảnh', 'Mỗi góc máy một khung hình đã dựng, kèm lời thoại. Dưới mỗi cảnh có nút xem thử và ô yêu cầu sửa.', null)
     if (step === 6)
       return stepCard(
-        <>7. Ráp, hậu kỳ {ready.video?.outdated && <Badge variant="outline">Video hiện có không khớp nội dung mới nhất</Badge>}</>,
-        'Ghép cảnh, chuyển cảnh, giọng đọc, nhạc và phụ đề thành video. Render trên CPU có thể mất vài phút.',
+        <>7. Ráp & phụ đề {ready.video?.outdated && <Badge variant="outline">Video hiện có không khớp nội dung mới nhất</Badge>}</>,
+        'Ghép cảnh, chuyển cảnh, giọng đọc, nhạc và phụ đề (tự tạo theo lời thoại) thành video. Render trên CPU có thể mất vài phút.',
         <>
           {running?.job === 'render' && <JobProgress running={running} />}
           <div>
@@ -575,12 +574,9 @@ export default function Video() {
   }
 
   return (
-    <section className="mx-auto flex max-w-3xl flex-col gap-6">
-      <div>
-        <h1 className="text-2xl font-semibold">Video</h1>
-        <p className="text-sm text-muted-foreground">Từ ý tưởng tới video, duyệt từng bước.</p>
-      </div>
-
+    <section className="flex flex-col gap-5">
+      <Stepper done={done} current={current} active={step} onSelect={setPicked} />
+      <div className="mx-auto flex w-full max-w-5xl flex-col gap-5">
       <div className="flex gap-2">
         <Select
           items={Object.fromEntries(projects.map((p) => [p.id, p.title]))}
@@ -609,14 +605,18 @@ export default function Video() {
         </Button>
       </div>
 
-      <Stepper done={done} current={current} active={step} onSelect={setPicked} />
-
       {error && <Alert variant="destructive"><AlertDescription className="whitespace-pre-line">{error}</AlertDescription></Alert>}
       {checking && !status && !creating && <p className="text-sm text-muted-foreground">Đang đọc dự án...</p>}
       {ready && ready.errors.length > 0 && (
         <Alert variant="destructive">
           <AlertDescription className="whitespace-pre-line">{ready.errors.join('\n')}</AlertDescription>
         </Alert>
+      )}
+
+      {!projectId && !creating && !error && (
+        <p className="rounded-xl border border-dashed p-8 text-center text-sm text-muted-foreground">
+          Chọn một dự án ở trên, hoặc bấm “Dự án mới” để bắt đầu.
+        </p>
       )}
 
       {(creating || status) && panel()}
@@ -630,6 +630,7 @@ export default function Video() {
           </p>
         </div>
       )}
+      </div>
     </section>
   )
 }

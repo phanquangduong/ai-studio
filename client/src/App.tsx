@@ -1,47 +1,76 @@
-import { Captions, Clapperboard, Volume2 } from 'lucide-react'
 import { useState } from 'react'
-import Sidebar, { type MenuItem } from '@/components/Sidebar'
+import { CaptionIcon, ClapperIcon, LogoIcon, MoonIcon, SpeakerIcon, SunIcon } from '@/components/ColorIcons'
 import { TooltipProvider } from '@/components/ui/tooltip'
+import { Button } from '@/components/ui/button'
 import { config } from '@/config'
+import { BrandPicker } from '@/components/BrandPicker'
+import { useBrand } from '@/hooks/useBrand'
 import { useTheme } from '@/hooks/useTheme'
 import Subtitles from '@/pages/Subtitles'
 import TextToSpeech from '@/pages/TextToSpeech'
 import Video from '@/pages/Video'
 
-const MENU: MenuItem[] = [
-  { id: 'tts', label: 'Text to Speech', icon: Volume2 },
-  { id: 'subtitle', label: 'Tạo phụ đề', icon: Captions },
-  { id: 'video', label: 'Video', icon: Clapperboard },
+const MENU = [
+  { id: 'video', label: 'Video', icon: ClapperIcon },
+  { id: 'tts', label: 'Text to Speech', icon: SpeakerIcon },
+  { id: 'subtitle', label: 'Tạo phụ đề', icon: CaptionIcon },
 ]
 
 const PAGES: Record<string, React.ReactNode> = {
+  video: <Video />,
   tts: <TextToSpeech />,
   subtitle: <Subtitles />,
-  video: <Video />,
 }
 
 export default function App() {
   const { theme, toggle } = useTheme()
-  const [active, setActive] = useState('tts')
-  const [collapsed, setCollapsed] = useState(() => localStorage.getItem('sidebar') === 'collapsed')
-
-  function toggleCollapsed() {
-    setCollapsed((c) => {
-      localStorage.setItem('sidebar', c ? 'open' : 'collapsed')
-      return !c
-    })
-  }
+  const { brand, setBrand } = useBrand()
+  const [active, setActive] = useState('video')
 
   return (
     <TooltipProvider>
-      <div className="flex min-h-screen">
-        <Sidebar items={MENU} active={active} onSelect={setActive}
-                 collapsed={collapsed} onToggleCollapsed={toggleCollapsed} appName={config.appName}
-                 theme={theme} onToggleTheme={toggle} />
-        <main className="min-w-0 flex-1 px-4 py-8 sm:px-6">
+      <div className="min-h-screen">
+        <header className="sticky top-0 z-30 flex items-center justify-between gap-3 border-b bg-card/90 px-4 py-4 shadow-sm backdrop-blur sm:px-6">
+          <div className="flex min-w-0 items-center gap-4">
+            <div className="flex shrink-0 items-center gap-2.5">
+              <LogoIcon className="size-9" />
+              <span className="text-lg font-extrabold tracking-tight max-sm:hidden">{config.appName}</span>
+            </div>
+            <nav className="flex gap-1.5 overflow-x-auto">
+              {MENU.map(({ id, label, icon: Icon }) => (
+                <button
+                  key={id}
+                  type="button"
+                  aria-current={id === active ? 'page' : undefined}
+                  onClick={() => setActive(id)}
+                  className={`flex shrink-0 items-center gap-2 rounded-xl border px-3 py-1.5 text-sm transition
+                    ${id === active
+                      ? 'border-transparent bg-brand font-bold text-primary-foreground shadow-md'
+                      : 'bg-card hover:shadow'}`}
+                >
+                  <Icon className="size-6" />
+                  {label}
+                </button>
+              ))}
+            </nav>
+          </div>
+          <div className="flex shrink-0 items-center gap-2">
+          <BrandPicker brand={brand} onChange={setBrand} />
+          <Button
+            variant="outline"
+            size="icon-lg"
+            className="rounded-xl shadow-sm"
+            onClick={toggle}
+            aria-label={theme === 'dark' ? 'Chế độ sáng' : 'Chế độ tối'}
+          >
+            {theme === 'dark' ? <SunIcon className="size-6" /> : <MoonIcon className="size-6" />}
+          </Button>
+          </div>
+        </header>
+        <main className="w-full px-4 py-4 sm:px-6">
           {/* Các trang luôn được giữ trong DOM để không mất dữ liệu khi chuyển trang */}
           {Object.entries(PAGES).map(([id, page]) => (
-            <div key={id} hidden={id !== active}>{page}</div>
+            <div key={id} hidden={id !== active}>{id === 'video' ? page : <div className="mx-auto max-w-3xl">{page}</div>}</div>
           ))}
         </main>
       </div>

@@ -1,5 +1,5 @@
 /**
- * npm run design -- <dự án> --item=character-thay-mot.jpeg --sections='{"outfit":"Áo nâu chấm vàng"}'
+ * npm run design -- <dự án> --item=character-<mã>.jpeg --sections='{"outfit":"Áo nâu chấm vàng"}'
  * Gửi các mục mô tả đã sửa cho Claude, chỉ vẽ lại mảnh của những mục đó rồi chụp ảnh duyệt.
  * Mặc định gọi qua Claude Code CLI (tính vào hạn mức gói); có ANTHROPIC_API_KEY thì gọi API (tính phí theo lượt).
  * Server truyền các mục qua biến môi trường DESIGN_SECTIONS.

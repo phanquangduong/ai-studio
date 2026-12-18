@@ -28,15 +28,7 @@ const person = (id: string, name: string, description: string): LibraryItem =>
   ({ type: 'character', kind: 'human', id, name, description })
 
 const BUILTIN: LibraryItem[] = [
-  person('thay-mot', 'Thầy bói râu bạc', 'Ông thầy bói già, mù, râu bạc, khăn xếp, áo dài nâu'),
-  person('thay-hai', 'Thầy bói đội nón', 'Ông thầy bói mù, râu đen, nón lá, áo dài xanh rêu'),
-  person('thay-ba', 'Thầy bói áo đỏ', 'Ông thầy bói mù, cao, không râu, khăn xếp, áo dài đỏ gạch'),
-  person('be-ti', 'Bé Tí', 'Bé trai, tóc để chỏm buộc dây đỏ, áo vàng nghệ'),
-  { type: 'environment', id: 'village', name: 'Sân làng quê', description: 'Sân đất làng quê Việt Nam: nhà mái ngói, luỹ tre, núi xa, trời nắng' },
   { type: 'environment', id: 'paper', name: 'Phông giấy', description: 'Phông giấy trơn cho mở đầu / kết' },
-  { type: 'prop', id: 'elephant', name: 'Voi', description: 'Con voi to đứng yên, vòi và tai cử động' },
-  { type: 'prop', id: 'tree', name: 'Cây', description: 'Cây to tán tròn' },
-  { type: 'prop', id: 'basket', name: 'Rổ', description: 'Cái rổ tre nhỏ' },
 ]
 
 export function listLibrary(): LibraryItem[] {
